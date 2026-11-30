@@ -63,12 +63,12 @@ parameters:
 
 versions:
   - name: "26.8"
-    release: "26.8.36.3"
+    release: "26.8.44.3"
     default: true
-    image: clickhouse:26.8.36.3-jammy
+    image: clickhouse:26.8.44.3-jammy
   - name: "26.3"
-    release: "26.3.62.3"
-    image: clickhouse:26.3.62.3-jammy
+    release: "26.3.69.4"
+    image: clickhouse:26.3.69.4-jammy
 
 app:
   deployment:

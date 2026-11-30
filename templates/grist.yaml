@@ -85,9 +85,9 @@ parameters:
 
 versions:
   - name: "1.7"
-    release: "1.7.22"
+    release: "1.7.23"
     default: true
-    image: gristlabs/grist-oss:1.7.22
+    image: gristlabs/grist-oss:1.7.23
 
 app:
   deployment:

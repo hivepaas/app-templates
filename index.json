@@ -492,7 +492,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 25554
+        "stars": 25799
       }
     },
     {
@@ -534,7 +534,7 @@
       },
       "stats": {
         "added": "2026-09-19",
-        "stars": 30297
+        "stars": 30559
       }
     },
     {
@@ -578,7 +578,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 38498
+        "stars": 38963
       }
     },
     {
@@ -619,7 +619,7 @@
       },
       "stats": {
         "added": "2026-09-19",
-        "stars": 748
+        "stars": 743
       }
     },
     {
@@ -675,7 +675,7 @@
       },
       "stats": {
         "added": "2026-09-28",
-        "stars": 74572
+        "stars": 80617
       }
     },
     {
@@ -726,7 +726,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 10313
+        "stars": 10354
       }
     },
     {
@@ -769,7 +769,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 8698
+        "stars": 8717
       }
     },
     {
@@ -812,7 +812,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 68334
+        "stars": 68783
       }
     },
     {
@@ -866,7 +866,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 15711
+        "stars": 15717
       }
     },
     {
@@ -908,7 +908,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 1342
+        "stars": 1363
       }
     },
     {
@@ -950,7 +950,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 41255
+        "stars": 41329
       }
     },
     {
@@ -1060,7 +1060,7 @@
       "requiresDockerApi": true,
       "stats": {
         "added": "2026-09-26",
-        "stars": 58105
+        "stars": 58665
       }
     },
     {
@@ -1145,7 +1145,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 29034
+        "stars": 29128
       }
     },
     {
@@ -1197,7 +1197,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 32462
+        "stars": 32735
       }
     },
     {
@@ -1239,7 +1239,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 15025
+        "stars": 15174
       }
     },
     {
@@ -1282,14 +1282,14 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 29662
+        "stars": 29771
       }
     },
     {
       "name": "authentik",
       "file": {
         "path": "templates/authentik.yaml",
-        "sha256": "38e83cdd5359f45e8fab7a64454f6ee981f95e33b455092dfc1d4a43852c7daa"
+        "sha256": "32ed9e821a84e14d7f0f5dfd3ac4a7d1d5f73653be1ab27fecdc8b63175923a5"
       },
       "icon": {
         "path": "icons/authentik.svg",
@@ -1329,7 +1329,7 @@
       "versions": [
         {
           "name": "2026.8",
-          "release": "2026.8.5",
+          "release": "2026.8.7",
           "default": true
         }
       ],
@@ -1338,7 +1338,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 26361
+        "stars": 26519
       }
     },
     {
@@ -1383,7 +1383,7 @@
       "requiresDockerApi": true,
       "stats": {
         "added": "2026-09-24",
-        "stars": 4440
+        "stars": 4451
       }
     },
     {
@@ -1425,7 +1425,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 7916
+        "stars": 8020
       }
     },
     {
@@ -1480,7 +1480,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 6348
+        "stars": 6409
       }
     },
     {
@@ -1520,14 +1520,14 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 4426
+        "stars": 4461
       }
     },
     {
       "name": "bentopdf",
       "file": {
         "path": "templates/bentopdf.yaml",
-        "sha256": "2dd4565ae545e7430b4904d674a31f2325df2c8891d580d3659dbcd981ec6be6"
+        "sha256": "5aa8d9c4059cf21c0a83db03fbabdf8e661a9ff14274f4683695d190a88a7ead"
       },
       "icon": {
         "path": "icons/bentopdf.svg",
@@ -1557,7 +1557,7 @@
       "versions": [
         {
           "name": "2.8",
-          "release": "2.8.11",
+          "release": "2.8.12",
           "default": true
         }
       ],
@@ -1566,7 +1566,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 16376
+        "stars": 16551
       }
     },
     {
@@ -1608,7 +1608,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 27398
+        "stars": 27747
       }
     },
     {
@@ -1658,7 +1658,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 19144
+        "stars": 19161
       }
     },
     {
@@ -1702,7 +1702,7 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 683
+        "stars": 688
       }
     },
     {
@@ -1748,7 +1748,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 28421
+        "stars": 28462
       }
     },
     {
@@ -1800,7 +1800,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 2194
+        "stars": 2220
       }
     },
     {
@@ -1847,7 +1847,7 @@
       },
       "stats": {
         "added": "2026-09-23",
-        "stars": 14718
+        "stars": 14756
       }
     },
     {
@@ -1891,7 +1891,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 2580
+        "stars": 2586
       }
     },
     {
@@ -1955,7 +1955,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 50084
+        "stars": 50500
       }
     },
     {
@@ -1998,7 +1998,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 18571
+        "stars": 18635
       }
     },
     {
@@ -2050,7 +2050,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 8435
+        "stars": 8591
       }
     },
     {
@@ -2093,7 +2093,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 35837
+        "stars": 36142
       }
     },
     {
@@ -2163,7 +2163,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 39965
+        "stars": 40826
       }
     },
     {
@@ -2205,14 +2205,14 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 29695
+        "stars": 29806
       }
     },
     {
       "name": "clickhouse",
       "file": {
         "path": "templates/clickhouse.yaml",
-        "sha256": "e8b775d702d2480ef38f888701f15e7fcef0f6e8fad14340fd50943f06b07c59"
+        "sha256": "2014f6f09d0ac989ae54a74b54326c7de66eba539c8075ef22931177917c599d"
       },
       "icon": {
         "path": "icons/clickhouse.svg",
@@ -2238,12 +2238,12 @@
       "versions": [
         {
           "name": "26.8",
-          "release": "26.8.36.3",
+          "release": "26.8.44.3",
           "default": true
         },
         {
           "name": "26.3",
-          "release": "26.3.62.3"
+          "release": "26.3.69.4"
         }
       ],
       "requires": {
@@ -2251,14 +2251,14 @@
       },
       "stats": {
         "added": "2026-09-17",
-        "stars": 50952
+        "stars": 51253
       }
     },
     {
       "name": "cloudbeaver",
       "file": {
         "path": "templates/cloudbeaver.yaml",
-        "sha256": "aa54685a82df14a940ae45e9f62fae4d544ce69d89dbae8ce16beed1b20d6012"
+        "sha256": "d5232ae6b6fbaf7fcf75f6cf035ae45a4dd4167b4f37cf3fad86ad9d9036f898"
       },
       "icon": {
         "path": "icons/cloudbeaver.svg",
@@ -2285,7 +2285,7 @@
       "versions": [
         {
           "name": "26.2",
-          "release": "26.2.4",
+          "release": "26.2.5.2",
           "default": true
         },
         {
@@ -2298,7 +2298,7 @@
       },
       "stats": {
         "added": "2026-09-23",
-        "stars": 5232
+        "stars": 5252
       }
     },
     {
@@ -2341,7 +2341,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 2975
+        "stars": 2989
       }
     },
     {
@@ -2385,7 +2385,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 16611
+        "stars": 16822
       }
     },
     {
@@ -2427,14 +2427,14 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 79884
+        "stars": 79989
       }
     },
     {
       "name": "collabora",
       "file": {
         "path": "templates/collabora.yaml",
-        "sha256": "75299188ad2be5cd44ac489475d6d67e69930ba483e4d8086ffbdb9a4efaa9c2"
+        "sha256": "bba05f7da5743115bfbb7c7c459994c053ab54d0d2a49284cd97fcdc2fa36424"
       },
       "icon": {
         "path": "icons/collabora.svg",
@@ -2461,7 +2461,7 @@
       "versions": [
         {
           "name": "26.04",
-          "release": "26.04.6.1.1",
+          "release": "26.04.6.2.1",
           "default": true
         }
       ],
@@ -2470,7 +2470,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 3397
+        "stars": 3411
       }
     },
     {
@@ -2513,14 +2513,14 @@
       },
       "stats": {
         "added": "2026-09-28",
-        "stars": 19732
+        "stars": 19812
       }
     },
     {
       "name": "copyparty",
       "file": {
         "path": "templates/copyparty.yaml",
-        "sha256": "19d591abf1672f0d5a6742d90179c4aa8d7ce668a6a5b10495121fea97998cbc"
+        "sha256": "d706202089b87b2e05af00dbf21722e08c952dddee5dda3f9235f0d852c5914a"
       },
       "icon": {
         "path": "icons/copyparty.svg",
@@ -2548,7 +2548,7 @@
       "versions": [
         {
           "name": "1.20",
-          "release": "1.20.26",
+          "release": "1.20.28",
           "default": true
         }
       ],
@@ -2557,7 +2557,7 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 47368
+        "stars": 47499
       }
     },
     {
@@ -2597,7 +2597,7 @@
       },
       "stats": {
         "added": "2026-09-17",
-        "stars": 7014
+        "stars": 7022
       }
     },
     {
@@ -2642,7 +2642,7 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 4453
+        "stars": 4459
       }
     },
     {
@@ -2683,7 +2683,7 @@
       },
       "stats": {
         "added": "2026-09-19",
-        "stars": 36419
+        "stars": 36628
       }
     },
     {
@@ -2728,14 +2728,14 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 27004
+        "stars": 27105
       }
     },
     {
       "name": "databend",
       "file": {
         "path": "templates/databend.yaml",
-        "sha256": "14c7c572e05be1da16fb345355dc4c1e225e326f80a969979f73e1f79aa36540"
+        "sha256": "37205e9b96dc3dd3f8584ad3656b3e63975c9754dca50f58010f507878f7f1d7"
       },
       "icon": {
         "path": "icons/databend.svg",
@@ -2762,7 +2762,7 @@
       "versions": [
         {
           "name": "1.2",
-          "release": "1.2.965",
+          "release": "1.2.971",
           "default": true
         }
       ],
@@ -2771,7 +2771,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 9497
+        "stars": 9509
       }
     },
     {
@@ -2817,14 +2817,14 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 7384
+        "stars": 7409
       }
     },
     {
       "name": "dependency-track",
       "file": {
         "path": "templates/dependency-track.yaml",
-        "sha256": "399eccdaa254a807dd9cf5903d6b915f2e07cd7482b8b1be37d937abe0d82e15"
+        "sha256": "0993f6bb1a65eb9fabce018d609fd5ab30454b17782a2074985a047ae19a830f"
       },
       "icon": {
         "path": "icons/dependency-track.svg",
@@ -2859,7 +2859,7 @@
       "versions": [
         {
           "name": "4.14",
-          "release": "4.14.6",
+          "release": "4.14.7",
           "default": true
         }
       ],
@@ -2868,7 +2868,7 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 4466
+        "stars": 4551
       }
     },
     {
@@ -2975,7 +2975,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 161261
+        "stars": 162156
       }
     },
     {
@@ -3024,7 +3024,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 38727
+        "stars": 38761
       }
     },
     {
@@ -3079,7 +3079,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 22345
+        "stars": 22464
       }
     },
     {
@@ -3131,7 +3131,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 15774
+        "stars": 15959
       }
     },
     {
@@ -3174,7 +3174,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 19056
+        "stars": 19198
       }
     },
     {
@@ -3219,7 +3219,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 4742
+        "stars": 4752
       }
     },
     {
@@ -3271,7 +3271,7 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 7874
+        "stars": 7914
       }
     },
     {
@@ -3312,7 +3312,7 @@
       },
       "stats": {
         "added": "2026-09-17",
-        "stars": 24908
+        "stars": 25019
       }
     },
     {
@@ -3354,7 +3354,7 @@
       },
       "stats": {
         "added": "2026-09-17",
-        "stars": 31877
+        "stars": 31963
       }
     },
     {
@@ -3399,7 +3399,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 40331
+        "stars": 40464
       }
     },
     {
@@ -3443,7 +3443,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 2278
+        "stars": 2285
       }
     },
     {
@@ -3497,7 +3497,7 @@
       "name": "duplicati",
       "file": {
         "path": "templates/duplicati.yaml",
-        "sha256": "b857cbdec133046884a4999c2321744e4a40c57a49b1621a95859f7db0d40dd7"
+        "sha256": "7a0804ed19752cb2c0d0cec7906de69b0024c07f3ff6345c48e528ea921f70fd"
       },
       "icon": {
         "path": "icons/duplicati.svg",
@@ -3522,7 +3522,7 @@
       "versions": [
         {
           "name": "2.4",
-          "release": "2.4.1.0",
+          "release": "2.4.1.1",
           "default": true
         }
       ],
@@ -3531,7 +3531,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 15208
+        "stars": 15232
       }
     },
     {
@@ -3580,14 +3580,14 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 4491
+        "stars": 4519
       }
     },
     {
       "name": "element-web",
       "file": {
         "path": "templates/element-web.yaml",
-        "sha256": "3798cd11e99e56e225bca93378892a1690be66f53010fad5308fa1928c87c303"
+        "sha256": "09e93305beee779d0d66f99851881caa7594f0281a2e49e4bfa9f6982557b552"
       },
       "icon": {
         "path": "icons/element-web.svg",
@@ -3613,7 +3613,7 @@
       "versions": [
         {
           "name": "1.12",
-          "release": "1.12.35",
+          "release": "1.12.36",
           "default": true
         }
       ],
@@ -3622,7 +3622,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 13661
+        "stars": 13687
       }
     },
     {
@@ -3711,7 +3711,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 41339
+        "stars": 41750
       }
     },
     {
@@ -3755,7 +3755,7 @@
       },
       "stats": {
         "added": "2026-09-28",
-        "stars": 12111
+        "stars": 12210
       }
     },
     {
@@ -3805,14 +3805,14 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 3620
+        "stars": 3684
       }
     },
     {
       "name": "etcd",
       "file": {
         "path": "templates/etcd.yaml",
-        "sha256": "6b1f1ccf762bf47e7e4106b5c56368e332e93bc4654bc71b078fffd857446a35"
+        "sha256": "63cc4e5ff7370be41ca85ad5584d405250e694bca405c9dff293d528c8cd4bd7"
       },
       "icon": {
         "path": "icons/etcd.svg",
@@ -3838,12 +3838,12 @@
       "versions": [
         {
           "name": "3.6",
-          "release": "3.6.16",
+          "release": "3.6.17",
           "default": true
         },
         {
           "name": "3.5",
-          "release": "3.5.35"
+          "release": "3.5.36"
         }
       ],
       "requires": {
@@ -3851,14 +3851,14 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 52615
+        "stars": 52685
       }
     },
     {
       "name": "etherpad",
       "file": {
         "path": "templates/etherpad.yaml",
-        "sha256": "16fc4ecf0e7386db9693ee354c5aeea34b58a06c72db7bba177a78c1c1a98bb2"
+        "sha256": "13fb385492e29b2b65c95d6dffd25f5504e630c774f58436a5e9c3a0d42ca711"
       },
       "icon": {
         "path": "icons/etherpad.svg",
@@ -3894,7 +3894,7 @@
       "versions": [
         {
           "name": "3.3",
-          "release": "3.3.17",
+          "release": "3.3.22",
           "default": true
         }
       ],
@@ -3903,7 +3903,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 18629
+        "stars": 18641
       }
     },
     {
@@ -3954,7 +3954,7 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 10558
+        "stars": 10568
       }
     },
     {
@@ -3998,14 +3998,14 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 135772
+        "stars": 136581
       }
     },
     {
       "name": "factorio",
       "file": {
         "path": "templates/factorio.yaml",
-        "sha256": "7cbb0f10d96d8da1b74c2f1119d5879f2ae5ac340cb6e80c51e0bcabceb3d058"
+        "sha256": "a198f489fb4e9ab7a8e309bc2ffd9b2e7d7008175f6cf3f074114c22020e2422"
       },
       "icon": {
         "path": "icons/factorio.svg",
@@ -4030,7 +4030,7 @@
       "versions": [
         {
           "name": "2.1",
-          "release": "2.1.24",
+          "release": "2.1.25",
           "default": true
         }
       ],
@@ -4039,7 +4039,7 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 1445
+        "stars": 1449
       }
     },
     {
@@ -4088,7 +4088,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 11113
+        "stars": 11115
       }
     },
     {
@@ -4141,7 +4141,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 4627
+        "stars": 4640
       }
     },
     {
@@ -4184,7 +4184,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 35848
+        "stars": 35822
       }
     },
     {
@@ -4232,7 +4232,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 14908
+        "stars": 14942
       }
     },
     {
@@ -4281,7 +4281,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 25260
+        "stars": 25376
       }
     },
     {
@@ -4325,7 +4325,7 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 2580
+        "stars": 2600
       }
     },
     {
@@ -4370,7 +4370,7 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 8296
+        "stars": 8319
       }
     },
     {
@@ -4414,7 +4414,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 16240
+        "stars": 16356
       }
     },
     {
@@ -4465,7 +4465,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 16439
+        "stars": 16445
       }
     },
     {
@@ -4509,7 +4509,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 4949
+        "stars": 4954
       }
     },
     {
@@ -4554,7 +4554,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 55570
+        "stars": 55603
       }
     },
     {
@@ -4607,7 +4607,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 55570
+        "stars": 55603
       }
     },
     {
@@ -4707,14 +4707,14 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 13247
+        "stars": 13322
       }
     },
     {
       "name": "freescout",
       "file": {
         "path": "templates/freescout.yaml",
-        "sha256": "52e8425b2a265460d34025658c82e054c5149f0063dfe345e5af4988e9f37851"
+        "sha256": "ca76f972bc64e97b7470405a5eb7db0148abd5d3fa60a91b4eb7acf0232f9981"
       },
       "icon": {
         "path": "icons/freescout.svg",
@@ -4750,7 +4750,7 @@
       "versions": [
         {
           "name": "2.2",
-          "release": "2.2.25",
+          "release": "2.2.27",
           "default": true
         }
       ],
@@ -4759,7 +4759,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 4671
+        "stars": 4679
       }
     },
     {
@@ -4801,7 +4801,7 @@
       },
       "stats": {
         "added": "2026-09-19",
-        "stars": 16597
+        "stars": 16706
       }
     },
     {
@@ -4851,7 +4851,7 @@
       },
       "stats": {
         "added": "2026-09-19",
-        "stars": 16597
+        "stars": 16706
       }
     },
     {
@@ -4902,7 +4902,7 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 1701
+        "stars": 1705
       }
     },
     {
@@ -4945,7 +4945,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 110594
+        "stars": 110882
       }
     },
     {
@@ -5031,7 +5031,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 12092
+        "stars": 12106
       }
     },
     {
@@ -5073,7 +5073,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 12794
+        "stars": 12989
       }
     },
     {
@@ -5119,7 +5119,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 55832
+        "stars": 55960
       }
     },
     {
@@ -5173,7 +5173,7 @@
       },
       "stats": {
         "added": "2026-09-19",
-        "stars": 9714
+        "stars": 9806
       }
     },
     {
@@ -5219,7 +5219,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 59109
+        "stars": 59377
       }
     },
     {
@@ -5304,14 +5304,14 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 59109
+        "stars": 59377
       }
     },
     {
       "name": "gitlab",
       "file": {
         "path": "templates/gitlab.yaml",
-        "sha256": "e545c3994cae3c57f2d0fb3b71dfb2a5bd3882d42798e101143a522d7ad90ee9"
+        "sha256": "c45b6549de78ca29a69ff48d4338461031d46e95f0371b315debff49ca79b785"
       },
       "icon": {
         "path": "icons/gitlab.svg",
@@ -5339,12 +5339,12 @@
       "versions": [
         {
           "name": "19.4",
-          "release": "19.4.7",
+          "release": "19.4.11",
           "default": true
         },
         {
           "name": "19.3",
-          "release": "19.3.8"
+          "release": "19.3.10"
         }
       ],
       "requires": {
@@ -5392,7 +5392,7 @@
       },
       "stats": {
         "added": "2026-09-19",
-        "stars": 38214
+        "stars": 38427
       }
     },
     {
@@ -5491,7 +5491,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 6166
+        "stars": 6208
       }
     },
     {
@@ -5540,7 +5540,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 47939
+        "stars": 48018
       }
     },
     {
@@ -5587,7 +5587,7 @@
       },
       "stats": {
         "added": "2026-09-19",
-        "stars": 13604
+        "stars": 13684
       }
     },
     {
@@ -5628,7 +5628,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 16209
+        "stars": 16242
       }
     },
     {
@@ -5677,7 +5677,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 16209
+        "stars": 16242
       }
     },
     {
@@ -5763,7 +5763,7 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 5058
+        "stars": 5111
       }
     },
     {
@@ -5804,7 +5804,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 77937
+        "stars": 78346
       }
     },
     {
@@ -5854,7 +5854,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 77937
+        "stars": 78346
       }
     },
     {
@@ -5904,7 +5904,7 @@
       },
       "stats": {
         "added": "2026-09-28",
-        "stars": 1831
+        "stars": 1875
       }
     },
     {
@@ -5947,7 +5947,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 15729
+        "stars": 15747
       }
     },
     {
@@ -5993,14 +5993,14 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 6813
+        "stars": 6850
       }
     },
     {
       "name": "grist",
       "file": {
         "path": "templates/grist.yaml",
-        "sha256": "76e06bd9dabcf0a72c13b2998eb565333384232121820b8a5886d552d4e2d2d0"
+        "sha256": "e7d3b20e472843c42af158ae6369981ea45381b94c9a33f75823858e99a534d5"
       },
       "icon": {
         "path": "icons/grist.svg",
@@ -6028,7 +6028,7 @@
       "versions": [
         {
           "name": "1.7",
-          "release": "1.7.22",
+          "release": "1.7.23",
           "default": true
         }
       ],
@@ -6037,7 +6037,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 12103
+        "stars": 12150
       }
     },
     {
@@ -6079,7 +6079,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 9686
+        "stars": 9724
       }
     },
     {
@@ -6130,7 +6130,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 8597
+        "stars": 8671
       }
     },
     {
@@ -6181,7 +6181,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 8297
+        "stars": 8372
       }
     },
     {
@@ -6254,7 +6254,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 45759
+        "stars": 46260
       }
     },
     {
@@ -6303,14 +6303,14 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 10521
+        "stars": 10570
       }
     },
     {
       "name": "hedgedoc",
       "file": {
         "path": "templates/hedgedoc.yaml",
-        "sha256": "d33d88fd002e1ad35263182853f3ce9ea1a1057fe5d3c1a597485e3df7925a0b"
+        "sha256": "bc7ffab3b726361c5c01ceaa0da31c49a74b277fdf122b582e33cf5a6ba2f2dd"
       },
       "icon": {
         "path": "icons/hedgedoc.svg",
@@ -6345,7 +6345,7 @@
       "versions": [
         {
           "name": "1.12",
-          "release": "1.12.0",
+          "release": "1.12.3",
           "default": true
         }
       ],
@@ -6354,7 +6354,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 7514
+        "stars": 7533
       }
     },
     {
@@ -6398,14 +6398,14 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 9414
+        "stars": 9428
       }
     },
     {
       "name": "heyform",
       "file": {
         "path": "templates/heyform.yaml",
-        "sha256": "bae05666b56f0b152f93c5fc10efd5d58fe002e7c3f66956ea4259e519e3cd09"
+        "sha256": "bfb33157fcad3f990dccb914c9786371a7deac1568843802ea71da9bee43e0c6"
       },
       "icon": {
         "path": "icons/heyform.svg",
@@ -6446,7 +6446,7 @@
       "versions": [
         {
           "name": "3.0",
-          "release": "3.0.7",
+          "release": "3.0.8",
           "default": true
         }
       ],
@@ -6455,7 +6455,7 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 9078
+        "stars": 9090
       }
     },
     {
@@ -6512,7 +6512,7 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 4181
+        "stars": 4208
       }
     },
     {
@@ -6556,7 +6556,7 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 5380
+        "stars": 5463
       }
     },
     {
@@ -6601,7 +6601,7 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 92319
+        "stars": 92553
       }
     },
     {
@@ -6643,7 +6643,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 7891
+        "stars": 8020
       }
     },
     {
@@ -6686,7 +6686,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 33696
+        "stars": 33881
       }
     },
     {
@@ -6731,7 +6731,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 11719
+        "stars": 11771
       }
     },
     {
@@ -6782,7 +6782,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 80828
+        "stars": 81018
       }
     },
     {
@@ -6836,7 +6836,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 50552
+        "stars": 50672
       }
     },
     {
@@ -6877,7 +6877,7 @@
       },
       "stats": {
         "added": "2026-09-28",
-        "stars": 369
+        "stars": 385
       }
     },
     {
@@ -6937,7 +6937,7 @@
       },
       "stats": {
         "added": "2026-09-19",
-        "stars": 119339
+        "stars": 120519
       }
     },
     {
@@ -6978,7 +6978,7 @@
       },
       "stats": {
         "added": "2026-09-19",
-        "stars": 119339
+        "stars": 120519
       }
     },
     {
@@ -7032,7 +7032,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 30530
+        "stars": 30905
       }
     },
     {
@@ -7071,7 +7071,7 @@
       },
       "stats": {
         "added": "2026-09-17",
-        "stars": 31814
+        "stars": 31839
       }
     },
     {
@@ -7122,7 +7122,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 6043
+        "stars": 6088
       }
     },
     {
@@ -7194,7 +7194,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 7866
+        "stars": 7931
       }
     },
     {
@@ -7255,7 +7255,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 10592
+        "stars": 10630
       }
     },
     {
@@ -7303,7 +7303,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 41284
+        "stars": 41395
       }
     },
     {
@@ -7346,7 +7346,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 16373
+        "stars": 16432
       }
     },
     {
@@ -7388,7 +7388,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 23415
+        "stars": 23466
       }
     },
     {
@@ -7431,7 +7431,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 59417
+        "stars": 59925
       }
     },
     {
@@ -7520,7 +7520,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 2515
+        "stars": 2524
       }
     },
     {
@@ -7568,7 +7568,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 26778
+        "stars": 26833
       }
     },
     {
@@ -7616,14 +7616,14 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 5165
+        "stars": 5170
       }
     },
     {
       "name": "joplin-server",
       "file": {
         "path": "templates/joplin-server.yaml",
-        "sha256": "35bf85e16ac4eb8dd7eb5242c004580a09c359201aa7c6e21e7c65ebfff1f847"
+        "sha256": "710b7eaf603854409f290bf607a99f21c86c715dc8473133103c2cee5cd3969e"
       },
       "icon": {
         "path": "icons/joplin-server.svg",
@@ -7659,7 +7659,7 @@
       "versions": [
         {
           "name": "3.7",
-          "release": "3.7.5",
+          "release": "3.7.6",
           "default": true
         }
       ],
@@ -7668,7 +7668,7 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 57200
+        "stars": 57424
       }
     },
     {
@@ -7711,7 +7711,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 8479
+        "stars": 8482
       }
     },
     {
@@ -7754,14 +7754,14 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 34222
+        "stars": 34393
       }
     },
     {
       "name": "kafka-ui",
       "file": {
         "path": "templates/kafka-ui.yaml",
-        "sha256": "c80d80445b6e0d72297b73f9fb6ebbcac8f12929ac8cd7c54099f0846f31b71b"
+        "sha256": "6663aba6d7dcd96b0e483115b80026059ea9c6847d52d0cbbae4c6e4434689e0"
       },
       "icon": {
         "path": "icons/kafka-ui.svg",
@@ -7788,7 +7788,7 @@
       "versions": [
         {
           "name": "1.5",
-          "release": "1.5.0",
+          "release": "1.5.1",
           "default": true
         }
       ],
@@ -7797,14 +7797,14 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 2844
+        "stars": 2865
       }
     },
     {
       "name": "kanboard",
       "file": {
         "path": "templates/kanboard.yaml",
-        "sha256": "611eafa3068cda3eec7ca1b330d40d8b791c19d8baa40dca2a46c73bfe9dd30a"
+        "sha256": "be65e32eec30caa6dab46fd064ef5294e2771fe7f8e4a404df4fcb1eb8103e83"
       },
       "icon": {
         "path": "icons/kanboard.svg",
@@ -7830,7 +7830,7 @@
       "versions": [
         {
           "name": "1.2",
-          "release": "1.2.57",
+          "release": "1.2.58",
           "default": true
         }
       ],
@@ -7839,7 +7839,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 9961
+        "stars": 9990
       }
     },
     {
@@ -7889,7 +7889,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 30601
+        "stars": 30956
       }
     },
     {
@@ -7931,7 +7931,7 @@
       },
       "stats": {
         "added": "2026-09-19",
-        "stars": 12136
+        "stars": 12213
       }
     },
     {
@@ -7984,14 +7984,14 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 5252
+        "stars": 5273
       }
     },
     {
       "name": "kestra",
       "file": {
         "path": "templates/kestra.yaml",
-        "sha256": "ac9abc10fd1b06450b9a7b50ba0cf5404c187688b62a397052a915c5088d030b"
+        "sha256": "d2e903f1fa7d865f9322b1764d1e290d19d1d214002ad7419ff53ad348da916f"
       },
       "icon": {
         "path": "icons/kestra.svg",
@@ -8029,7 +8029,7 @@
       "versions": [
         {
           "name": "2.0",
-          "release": "2.0.10",
+          "release": "2.0.13",
           "default": true
         }
       ],
@@ -8038,7 +8038,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 30242
+        "stars": 30399
       }
     },
     {
@@ -8087,7 +8087,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 37888
+        "stars": 38133
       }
     },
     {
@@ -8135,7 +8135,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 5164
+        "stars": 5190
       }
     },
     {
@@ -8180,7 +8180,7 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 999
+        "stars": 1018
       }
     },
     {
@@ -8232,7 +8232,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 17351
+        "stars": 17361
       }
     },
     {
@@ -8275,7 +8275,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 6851
+        "stars": 6893
       }
     },
     {
@@ -8322,7 +8322,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 14717
+        "stars": 14931
       }
     },
     {
@@ -8362,7 +8362,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 11207
+        "stars": 11227
       }
     },
     {
@@ -8477,7 +8477,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 28703
+        "stars": 28793
       }
     },
     {
@@ -8528,7 +8528,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 156696
+        "stars": 157031
       }
     },
     {
@@ -8591,7 +8591,7 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 37481
+        "stars": 38004
       }
     },
     {
@@ -8636,7 +8636,7 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 37481
+        "stars": 38004
       }
     },
     {
@@ -8686,7 +8686,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 12113
+        "stars": 12163
       }
     },
     {
@@ -8743,7 +8743,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 47177
+        "stars": 47686
       }
     },
     {
@@ -8789,7 +8789,7 @@
       },
       "stats": {
         "added": "2026-09-28",
-        "stars": 149
+        "stars": 150
       }
     },
     {
@@ -8834,7 +8834,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 15306
+        "stars": 15338
       }
     },
     {
@@ -8879,7 +8879,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 17769
+        "stars": 17888
       }
     },
     {
@@ -8922,7 +8922,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 5829
+        "stars": 5863
       }
     },
     {
@@ -8964,7 +8964,7 @@
       },
       "stats": {
         "added": "2026-09-19",
-        "stars": 11425
+        "stars": 11488
       }
     },
     {
@@ -9013,7 +9013,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 11425
+        "stars": 11488
       }
     },
     {
@@ -9056,7 +9056,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 3954
+        "stars": 3971
       }
     },
     {
@@ -9106,7 +9106,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 20446
+        "stars": 20574
       }
     },
     {
@@ -9156,7 +9156,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 24322
+        "stars": 24521
       }
     },
     {
@@ -9206,7 +9206,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 63336
+        "stars": 64177
       }
     },
     {
@@ -9248,7 +9248,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 6627
+        "stars": 6692
       }
     },
     {
@@ -9293,7 +9293,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 50391
+        "stars": 50628
       }
     },
     {
@@ -9344,14 +9344,14 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 14937
+        "stars": 15008
       }
     },
     {
       "name": "loki",
       "file": {
         "path": "templates/loki.yaml",
-        "sha256": "148cbbb66370bfbd86b13b92b7b01e505bc9bd680889fabe281fa166f72bab84"
+        "sha256": "1ca191708afd5f19118469b3944c1a28d9bc8d384d767ff6112d0420e95f07ff"
       },
       "icon": {
         "path": "icons/loki.svg",
@@ -9376,7 +9376,7 @@
       "versions": [
         {
           "name": "3.7",
-          "release": "3.7.10",
+          "release": "3.7.11",
           "default": true
         }
       ],
@@ -9385,7 +9385,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 29166
+        "stars": 29299
       }
     },
     {
@@ -9426,14 +9426,14 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 13868
+        "stars": 13913
       }
     },
     {
       "name": "mage-ai",
       "file": {
         "path": "templates/mage-ai.yaml",
-        "sha256": "6e04c3f51e78d8cd7ce45d8d33b7e97daa7b4af5393f3ce8204a8831c74a56f1"
+        "sha256": "3525dffca21353ecbe84531d3df0f094f9630c4cd8b0e9bf95c6ef5745a897dc"
       },
       "icon": {
         "path": "icons/mage-ai.svg",
@@ -9469,7 +9469,7 @@
       "versions": [
         {
           "name": "0.9",
-          "release": "0.9.80",
+          "release": "0.9.81",
           "default": true
         }
       ],
@@ -9478,7 +9478,7 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 8848
+        "stars": 8850
       }
     },
     {
@@ -9519,7 +9519,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 10944
+        "stars": 11070
       }
     },
     {
@@ -9562,14 +9562,14 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 12086
+        "stars": 12109
       }
     },
     {
       "name": "mariadb",
       "file": {
         "path": "templates/mariadb.yaml",
-        "sha256": "b6a57f7a983c84b39a3e4d96c7b33016124cfd4f67b8b62ce209e789e13b2a37"
+        "sha256": "18d802445a3d61060fa639c3fcae8b7f57c32d74e3c8a1682f22688547d4bf77"
       },
       "icon": {
         "path": "icons/mariadb.svg",
@@ -9593,12 +9593,12 @@
       "versions": [
         {
           "name": "11.8",
-          "release": "11.8.9",
+          "release": "11.8.10",
           "default": true
         },
         {
           "name": "11.4",
-          "release": "11.4.13"
+          "release": "11.4.14"
         }
       ],
       "requires": {
@@ -9606,14 +9606,14 @@
       },
       "stats": {
         "added": "2026-09-17",
-        "stars": 8596
+        "stars": 8674
       }
     },
     {
       "name": "mariadb-managed",
       "file": {
         "path": "templates/mariadb-managed.yaml",
-        "sha256": "f9225a23e85728ab9478dabecad6460e657eadefc7798bbc7be61dfbfc9fb467"
+        "sha256": "e3c9aca0adb0cfbe5176e732ab7d90600c3d724b83844df4f33f417f74b92a1e"
       },
       "icon": {
         "path": "icons/mariadb.svg",
@@ -9640,12 +9640,12 @@
       "versions": [
         {
           "name": "11.8",
-          "release": "11.8.9",
+          "release": "11.8.10",
           "default": true
         },
         {
           "name": "11.4",
-          "release": "11.4.13"
+          "release": "11.4.14"
         }
       ],
       "requires": {
@@ -9657,14 +9657,14 @@
       "managed": "mariadb",
       "stats": {
         "added": "2026-10-19",
-        "stars": 8596
+        "stars": 8674
       }
     },
     {
       "name": "mariadb-replica",
       "file": {
         "path": "templates/mariadb-replica.yaml",
-        "sha256": "f6d0e856c130db0ee5944a986f34b46f7b852a8b65b3c69b3715d978dc0b6405"
+        "sha256": "663af81f1a5be1b07d791b6fc3a7bd4e0a94bc6752c3787bfb6f061656c37a86"
       },
       "icon": {
         "path": "icons/mariadb.svg",
@@ -9692,12 +9692,12 @@
       "versions": [
         {
           "name": "11.8",
-          "release": "11.8.9",
+          "release": "11.8.10",
           "default": true
         },
         {
           "name": "11.4",
-          "release": "11.4.13"
+          "release": "11.4.14"
         }
       ],
       "requires": {
@@ -9705,7 +9705,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 8596
+        "stars": 8674
       }
     },
     {
@@ -9761,7 +9761,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 23559
+        "stars": 23809
       }
     },
     {
@@ -9812,7 +9812,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 4078
+        "stars": 4108
       }
     },
     {
@@ -9888,7 +9888,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 50603
+        "stars": 50602
       }
     },
     {
@@ -9943,14 +9943,14 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 5180
+        "stars": 5190
       }
     },
     {
       "name": "matomo",
       "file": {
         "path": "templates/matomo.yaml",
-        "sha256": "06edf2c7e2b937b0890f36a77d6abfaa972c3c870b8d84be7e94a5eee66da3a3"
+        "sha256": "98449f32e864479e2057acd7e058563f269f0cf70a2bd9540a04140859c86d07"
       },
       "icon": {
         "path": "icons/matomo.svg",
@@ -9984,7 +9984,7 @@
       "versions": [
         {
           "name": "5",
-          "release": "5.14.2",
+          "release": "5.14.3",
           "default": true
         }
       ],
@@ -9993,14 +9993,14 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 22030
+        "stars": 22075
       }
     },
     {
       "name": "mattermost",
       "file": {
         "path": "templates/mattermost.yaml",
-        "sha256": "3c8e9b31ca3d1181663566430e1ac7f0e50c900b3601dd02874f1c69f9916ca7"
+        "sha256": "50179014ec9cce28286987a4b8accb96f72727c22d4bdc32d278c112fa103fda"
       },
       "icon": {
         "path": "icons/mattermost.svg",
@@ -10034,7 +10034,7 @@
       "versions": [
         {
           "name": "11.11",
-          "release": "11.11.4",
+          "release": "11.11.5",
           "default": true
         }
       ],
@@ -10043,7 +10043,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 39624
+        "stars": 39744
       }
     },
     {
@@ -10084,14 +10084,14 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 13913
+        "stars": 14054
       }
     },
     {
       "name": "mediawiki",
       "file": {
         "path": "templates/mediawiki.yaml",
-        "sha256": "adb22fe7f6042081e5a9a1c961b16b3df4c1ea774401e56147164e9801e145d0"
+        "sha256": "cca9d331a9c755f20a4d7dfaeae3ad313483b71b1630f77da21523b828049d6e"
       },
       "icon": {
         "path": "icons/mediawiki.svg",
@@ -10127,7 +10127,7 @@
       "versions": [
         {
           "name": "1.46",
-          "release": "1.46.2",
+          "release": "1.46.3",
           "default": true
         }
       ],
@@ -10174,7 +10174,7 @@
       },
       "stats": {
         "added": "2026-09-17",
-        "stars": 59870
+        "stars": 60056
       }
     },
     {
@@ -10214,7 +10214,7 @@
       },
       "stats": {
         "added": "2026-09-17",
-        "stars": 14305
+        "stars": 14316
       }
     },
     {
@@ -10255,7 +10255,7 @@
       },
       "stats": {
         "added": "2026-09-19",
-        "stars": 64498
+        "stars": 64800
       }
     },
     {
@@ -10302,14 +10302,14 @@
       },
       "stats": {
         "added": "2026-09-19",
-        "stars": 64498
+        "stars": 64800
       }
     },
     {
       "name": "metabase",
       "file": {
         "path": "templates/metabase.yaml",
-        "sha256": "42f80613acee5ce1be6a7f6c212b254e94e3aa544cbac0afdae387b4039b3390"
+        "sha256": "a6dfcedebbece1dbcfa4606db38cfdf72861dfaaa0d65e51dd539db5971ec0dd"
       },
       "icon": {
         "path": "icons/metabase.svg",
@@ -10342,7 +10342,7 @@
       "versions": [
         {
           "name": "0.63",
-          "release": "0.63.22.3",
+          "release": "0.63.22.5",
           "default": true
         }
       ],
@@ -10351,7 +10351,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 50357
+        "stars": 50677
       }
     },
     {
@@ -10402,7 +10402,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 2761
+        "stars": 2759
       }
     },
     {
@@ -10444,7 +10444,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 15276
+        "stars": 15385
       }
     },
     {
@@ -10489,14 +10489,14 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 46674
+        "stars": 46763
       }
     },
     {
       "name": "mimir",
       "file": {
         "path": "templates/mimir.yaml",
-        "sha256": "49d97c0cfbfe4fe7ec3b7b7c6bd4e1b2597998a9d05dfb0e056168edc46b63db"
+        "sha256": "5d3cbdca0ecb801ff4517988ec8e924d2c1193c2460757b231122ebfaf0529db"
       },
       "icon": {
         "path": "icons/mimir.svg",
@@ -10524,7 +10524,7 @@
       "versions": [
         {
           "name": "3.2",
-          "release": "3.2.5",
+          "release": "3.2.6",
           "default": true
         }
       ],
@@ -10533,7 +10533,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 5282
+        "stars": 5296
       }
     },
     {
@@ -10575,7 +10575,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 14553
+        "stars": 14589
       }
     },
     {
@@ -10617,14 +10617,14 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 1884
+        "stars": 1893
       }
     },
     {
       "name": "miniflux",
       "file": {
         "path": "templates/miniflux.yaml",
-        "sha256": "5c5486d6489e72fec34f8a51ecc142f4055aead2db165e6b815f0a944b7d544e"
+        "sha256": "cf8bb88bc8ab01cacba1feaa864c338f6baf446a28a2eafbac5aaedaf2673c99"
       },
       "icon": {
         "path": "icons/miniflux.svg",
@@ -10657,7 +10657,7 @@
       "versions": [
         {
           "name": "2.3",
-          "release": "2.3.5",
+          "release": "2.3.6",
           "default": true
         }
       ],
@@ -10666,7 +10666,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 9942
+        "stars": 9993
       }
     },
     {
@@ -10720,7 +10720,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 11393
+        "stars": 11411
       }
     },
     {
@@ -10766,7 +10766,7 @@
       },
       "stats": {
         "added": "2026-09-17",
-        "stars": 28681
+        "stars": 28759
       }
     },
     {
@@ -10818,7 +10818,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 25788
+        "stars": 25872
       }
     },
     {
@@ -10869,14 +10869,14 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 7615
+        "stars": 7668
       }
     },
     {
       "name": "mosquitto",
       "file": {
         "path": "templates/mosquitto.yaml",
-        "sha256": "a081b4837ece9de672c38a7a249cb2419cc5727c6dd5ec40a89a9a9131a0eeec"
+        "sha256": "763dfba9a983e54341df1a291445dd6081b34dae4162328ab796c37c9c159785"
       },
       "icon": {
         "path": "icons/mosquitto.svg",
@@ -10903,7 +10903,7 @@
       "versions": [
         {
           "name": "2.0",
-          "release": "2.0.22",
+          "release": "2.0.23",
           "default": true
         }
       ],
@@ -10912,7 +10912,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 11434
+        "stars": 11515
       }
     },
     {
@@ -10956,7 +10956,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 8423
+        "stars": 8453
       }
     },
     {
@@ -11002,14 +11002,14 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 3058
+        "stars": 3065
       }
     },
     {
       "name": "mysql",
       "file": {
         "path": "templates/mysql.yaml",
-        "sha256": "d1a4405dcb588193d3569640a1e81e07a06098e06ca1ebf13b9f38d7c8dad3ae"
+        "sha256": "094193da5c7f16dc4b6c7bd4743a33dd85dada26d8b4ecb852c4c65826c95e82"
       },
       "icon": {
         "path": "icons/mysql.svg",
@@ -11032,12 +11032,12 @@
       "versions": [
         {
           "name": "8.4",
-          "release": "8.4.13",
+          "release": "8.4.13.1",
           "default": true
         },
         {
           "name": "9.7",
-          "release": "9.7.4"
+          "release": "9.7.4.1"
         }
       ],
       "requires": {
@@ -11045,14 +11045,14 @@
       },
       "stats": {
         "added": "2026-09-17",
-        "stars": 12517
+        "stars": 12538
       }
     },
     {
       "name": "mysql-replica",
       "file": {
         "path": "templates/mysql-replica.yaml",
-        "sha256": "c1a95e5aa75c49f6dfbbc3f5f32cb8b785f9484ba848238dfb3978d0782cffdf"
+        "sha256": "5a1c67218ff59c335a3a85dd0eef832ea4b3d9ce3d57e3ffd160ea796b90d9ec"
       },
       "icon": {
         "path": "icons/mysql.svg",
@@ -11080,12 +11080,12 @@
       "versions": [
         {
           "name": "8.4",
-          "release": "8.4.13",
+          "release": "8.4.13.1",
           "default": true
         },
         {
           "name": "9.7",
-          "release": "9.7.4"
+          "release": "9.7.4.1"
         }
       ],
       "requires": {
@@ -11093,7 +11093,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 12517
+        "stars": 12538
       }
     },
     {
@@ -11137,7 +11137,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 210627
+        "stars": 212566
       }
     },
     {
@@ -11193,7 +11193,7 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 210627
+        "stars": 212566
       }
     },
     {
@@ -11231,7 +11231,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 210627
+        "stars": 212566
       }
     },
     {
@@ -11275,7 +11275,7 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 210627
+        "stars": 212566
       }
     },
     {
@@ -11316,7 +11316,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 21046
+        "stars": 21243
       }
     },
     {
@@ -11358,14 +11358,14 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 24770
+        "stars": 25072
       }
     },
     {
       "name": "neo4j",
       "file": {
         "path": "templates/neo4j.yaml",
-        "sha256": "871ad5d8e00895c722bca49fb796e98fcc44a0db4706285806061561fefe339d"
+        "sha256": "5c8bfb697479add04cd2c36c94900e145da77d168797c60bbff5e7134797b8c1"
       },
       "icon": {
         "path": "icons/neo4j.svg",
@@ -11388,7 +11388,7 @@
       "versions": [
         {
           "name": "5.26",
-          "release": "5.26.33",
+          "release": "5.26.34",
           "default": true
         }
       ],
@@ -11397,7 +11397,7 @@
       },
       "stats": {
         "added": "2026-09-17",
-        "stars": 17444
+        "stars": 17514
       }
     },
     {
@@ -11465,7 +11465,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 21888
+        "stars": 21981
       }
     },
     {
@@ -11519,7 +11519,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 37530
+        "stars": 37689
       }
     },
     {
@@ -11575,14 +11575,14 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 37530
+        "stars": 37689
       }
     },
     {
       "name": "nexterm",
       "file": {
         "path": "templates/nexterm.yaml",
-        "sha256": "0c7b0a864340c63572f562736f63b67f0c28d2b871a36ef551f1b579f27c5d1a"
+        "sha256": "1ac6213b3876d0caa29dcc45a6b81365c8d9aa5d63b61ea28a9397203f686541"
       },
       "icon": {
         "path": "icons/nexterm.svg",
@@ -11612,7 +11612,7 @@
       "versions": [
         {
           "name": "1.2",
-          "release": "1.2.2-BETA",
+          "release": "1.2.3",
           "default": true
         }
       ],
@@ -11621,14 +11621,14 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 5134
+        "stars": 5162
       }
     },
     {
       "name": "nocobase",
       "file": {
         "path": "templates/nocobase.yaml",
-        "sha256": "98bfc01ae627d298d95148d9a6bd7f208adf2228c34fd500c617ef48b05dead6"
+        "sha256": "9aad95111ec8c4ab92893e5482c7019b2e00cdcaa76afd7cd47f342126afc6f2"
       },
       "icon": {
         "path": "icons/nocobase.svg",
@@ -11664,7 +11664,7 @@
       "versions": [
         {
           "name": "2.2",
-          "release": "2.2.46",
+          "release": "2.2.53",
           "default": true
         }
       ],
@@ -11673,7 +11673,7 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 24943
+        "stars": 25063
       }
     },
     {
@@ -11722,14 +11722,14 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 65546
+        "stars": 65661
       }
     },
     {
       "name": "node-red",
       "file": {
         "path": "templates/node-red.yaml",
-        "sha256": "1048c23abae03b014e5895421e6ae9dc1e1635f0edad14326e8aa611f29f54c9"
+        "sha256": "6df211d123a84e6b0a7cdc50674b061653b8d21fb61185bc4c36f4e43456f382"
       },
       "icon": {
         "path": "icons/node-red.svg",
@@ -11756,7 +11756,7 @@
       "versions": [
         {
           "name": "4.1",
-          "release": "4.1.17",
+          "release": "4.1.18",
           "default": true
         }
       ],
@@ -11765,7 +11765,7 @@
       },
       "stats": {
         "added": "2026-09-19",
-        "stars": 23850
+        "stars": 23900
       }
     },
     {
@@ -11805,7 +11805,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 35586
+        "stars": 35823
       }
     },
     {
@@ -11852,7 +11852,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 12997
+        "stars": 13106
       }
     },
     {
@@ -11907,7 +11907,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 55829
+        "stars": 56210
       }
     },
     {
@@ -11950,7 +11950,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 187180
+        "stars": 188594
       }
     },
     {
@@ -11995,7 +11995,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 10729
+        "stars": 10826
       }
     },
     {
@@ -12048,14 +12048,14 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 15365
+        "stars": 15383
       }
     },
     {
       "name": "onetimesecret",
       "file": {
         "path": "templates/onetimesecret.yaml",
-        "sha256": "2f2d5fab1ef7c51cd76e06bc805def634d4afe530f560d87583084ca785b676f"
+        "sha256": "f8abc49c94144c6ceb1305fe6ecbf07ccce3d3955e1d621d262d693e381cb913"
       },
       "icon": {
         "path": "icons/onetimesecret.svg",
@@ -12088,7 +12088,7 @@
       "versions": [
         {
           "name": "0.26",
-          "release": "0.26.19",
+          "release": "0.26.21",
           "default": true
         }
       ],
@@ -12097,7 +12097,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 2992
+        "stars": 3002
       }
     },
     {
@@ -12142,7 +12142,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 7132
+        "stars": 7178
       }
     },
     {
@@ -12181,14 +12181,14 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 158804
+        "stars": 159869
       }
     },
     {
       "name": "openbao",
       "file": {
         "path": "templates/openbao.yaml",
-        "sha256": "d639411c5244cf31613372b79b3e210eb8c9df8aeb15f97200551d8b1b10338b"
+        "sha256": "be88437f1a5071348ebe5f5a25d246ab765875f01090772b81d2312c8ecd6df5"
       },
       "icon": {
         "path": "icons/openbao.svg",
@@ -12214,12 +12214,12 @@
       "versions": [
         {
           "name": "2.7",
-          "release": "2.7.2",
+          "release": "2.7.3",
           "default": true
         },
         {
           "name": "2.6",
-          "release": "2.6.5"
+          "release": "2.6.6"
         }
       ],
       "requires": {
@@ -12227,7 +12227,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 9046
+        "stars": 9329
       }
     },
     {
@@ -12287,14 +12287,14 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 394563
+        "stars": 395459
       }
     },
     {
       "name": "opencloud",
       "file": {
         "path": "templates/opencloud.yaml",
-        "sha256": "d833cb6790bff500b372b881b7cccba9c50ca3f2fe4d428f073442737dc19bbe"
+        "sha256": "184bdf4919dc48ec1a404b82314cb9e6ef0a6e7020cfd85d954835fba5b952e6"
       },
       "icon": {
         "path": "icons/opencloud.svg",
@@ -12322,7 +12322,7 @@
       "versions": [
         {
           "name": "7.2",
-          "release": "7.2.5",
+          "release": "7.2.6",
           "default": true
         }
       ],
@@ -12331,7 +12331,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 6348
+        "stars": 6433
       }
     },
     {
@@ -12378,7 +12378,7 @@
       },
       "stats": {
         "added": "2026-09-24",
-        "stars": 93572
+        "stars": 94603
       }
     },
     {
@@ -12425,14 +12425,14 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 23070
+        "stars": 23222
       }
     },
     {
       "name": "openproject",
       "file": {
         "path": "templates/openproject.yaml",
-        "sha256": "a63c41d0b9b5c28eea9f76f00c5031c1077aa3d187370b177bc4bbb1ff96c625"
+        "sha256": "097d253c53bf4dda47e49bf70d2df27ce6c4811a6bdb58fbb699fc5a90b5223c"
       },
       "icon": {
         "path": "icons/openproject.svg",
@@ -12466,7 +12466,7 @@
       "versions": [
         {
           "name": "17",
-          "release": "17.9.7",
+          "release": "17.9.8",
           "default": true
         }
       ],
@@ -12475,14 +12475,14 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 17420
+        "stars": 17870
       }
     },
     {
       "name": "opensearch",
       "file": {
         "path": "templates/opensearch.yaml",
-        "sha256": "fdeda02a70cc2f44fd07fc7fdafec0c14a1a7731eeb459a60a1f82b05c8be7e4"
+        "sha256": "37ddf1066011831ab9afdcbc8792d4ef0208bf0332332e845cd1d10fdf630136"
       },
       "icon": {
         "path": "icons/opensearch.svg",
@@ -12515,7 +12515,7 @@
         },
         {
           "name": "2.19",
-          "release": "2.19.7"
+          "release": "2.19.8"
         }
       ],
       "requires": {
@@ -12523,7 +12523,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 14012
+        "stars": 14093
       }
     },
     {
@@ -12587,7 +12587,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 4007
+        "stars": 4019
       }
     },
     {
@@ -12630,7 +12630,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 5052
+        "stars": 5073
       }
     },
     {
@@ -12686,7 +12686,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 41278
+        "stars": 41422
       }
     },
     {
@@ -12750,7 +12750,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 18346
+        "stars": 18376
       }
     },
     {
@@ -12791,14 +12791,14 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 11670
+        "stars": 11708
       }
     },
     {
       "name": "pairdrop",
       "file": {
         "path": "templates/pairdrop.yaml",
-        "sha256": "a5e368da93fa3ceb89448fc87ab076fb175cede6410592e432393779a5a0ea7d"
+        "sha256": "535a8d120c09bc2fdf6d9df4e4d2dbf88991ed1d7ca29ddc76a21e2b896db593"
       },
       "icon": {
         "path": "icons/pairdrop.png",
@@ -12827,7 +12827,7 @@
       "versions": [
         {
           "name": "1.11",
-          "release": "1.11.2",
+          "release": "1.11.3",
           "default": true
         }
       ],
@@ -12836,7 +12836,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 11819
+        "stars": 11933
       }
     },
     {
@@ -12907,7 +12907,7 @@
       },
       "stats": {
         "added": "2026-09-19",
-        "stars": 48158
+        "stars": 48813
       }
     },
     {
@@ -12953,7 +12953,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 5753
+        "stars": 5782
       }
     },
     {
@@ -13000,7 +13000,7 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 9522
+        "stars": 9572
       }
     },
     {
@@ -13052,7 +13052,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 6237
+        "stars": 6254
       }
     },
     {
@@ -13109,7 +13109,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 15413
+        "stars": 15438
       }
     },
     {
@@ -13182,7 +13182,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 62413
+        "stars": 62938
       }
     },
     {
@@ -13223,7 +13223,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 3946
+        "stars": 3960
       }
     },
     {
@@ -13265,7 +13265,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 4452
+        "stars": 4468
       }
     },
     {
@@ -13324,7 +13324,7 @@
       },
       "stats": {
         "added": "2026-09-17",
-        "stars": 23694
+        "stars": 23874
       }
     },
     {
@@ -13374,7 +13374,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 40454
+        "stars": 40494
       }
     },
     {
@@ -13417,14 +13417,14 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 7974
+        "stars": 7982
       }
     },
     {
       "name": "picoshare",
       "file": {
         "path": "templates/picoshare.yaml",
-        "sha256": "5eefefdfc978ed0393bdece901b27d216a9395a1fcb30e1f5a14c7f50ee79bcb"
+        "sha256": "ab82af7d91add3e64e6d755a4df4915148ef829a63399e96a4c38873151d5c57"
       },
       "icon": {
         "path": "icons/picoshare.svg",
@@ -13450,7 +13450,7 @@
       "versions": [
         {
           "name": "1.5",
-          "release": "1.5.4",
+          "release": "1.5.5",
           "default": true
         }
       ],
@@ -13459,7 +13459,7 @@
       },
       "stats": {
         "added": "2026-09-19",
-        "stars": 3071
+        "stars": 3064
       }
     },
     {
@@ -13503,7 +13503,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 11785
+        "stars": 11824
       }
     },
     {
@@ -13576,7 +13576,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 62509
+        "stars": 63480
       }
     },
     {
@@ -13626,14 +13626,14 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 12687
+        "stars": 12723
       }
     },
     {
       "name": "plausible",
       "file": {
         "path": "templates/plausible.yaml",
-        "sha256": "f766f3709f1548eb7c5474f3dc5ef3fd57175c30d3c29f6a372da1977e419541"
+        "sha256": "9ca5c21b72f01d32e63bce9ce133be3a421f1e372b9989caba37c2ebc9e9222b"
       },
       "icon": {
         "path": "icons/plausible.svg",
@@ -13672,7 +13672,7 @@
       "versions": [
         {
           "name": "3.2",
-          "release": "3.2.1",
+          "release": "3.2.2",
           "default": true
         }
       ],
@@ -13681,7 +13681,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 29862
+        "stars": 29975
       }
     },
     {
@@ -13767,7 +13767,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 10329
+        "stars": 10539
       }
     },
     {
@@ -13810,7 +13810,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 61585
+        "stars": 61603
       }
     },
     {
@@ -13867,7 +13867,7 @@
       },
       "stats": {
         "added": "2026-09-17",
-        "stars": 1603
+        "stars": 1604
       }
     },
     {
@@ -13937,7 +13937,7 @@
       },
       "stats": {
         "added": "2026-09-17",
-        "stars": 22843
+        "stars": 23011
       }
     },
     {
@@ -14030,7 +14030,7 @@
       "managed": "postgres",
       "stats": {
         "added": "2026-10-18",
-        "stars": 22843
+        "stars": 23011
       }
     },
     {
@@ -14102,7 +14102,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 22843
+        "stars": 23011
       }
     },
     {
@@ -14151,7 +14151,7 @@
       },
       "stats": {
         "added": "2026-09-19",
-        "stars": 1842
+        "stars": 1849
       }
     },
     {
@@ -14224,7 +14224,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 41725
+        "stars": 42706
       }
     },
     {
@@ -14274,7 +14274,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 9256
+        "stars": 9273
       }
     },
     {
@@ -14315,7 +14315,7 @@
       },
       "stats": {
         "added": "2026-09-19",
-        "stars": 8746
+        "stars": 8781
       }
     },
     {
@@ -14356,7 +14356,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 67643
+        "stars": 68044
       }
     },
     {
@@ -14397,7 +14397,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 7591
+        "stars": 7694
       }
     },
     {
@@ -14438,7 +14438,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 41663
+        "stars": 42095
       }
     },
     {
@@ -14479,7 +14479,7 @@
       },
       "stats": {
         "added": "2026-09-17",
-        "stars": 35586
+        "stars": 35775
       }
     },
     {
@@ -14519,7 +14519,7 @@
       },
       "stats": {
         "added": "2026-09-17",
-        "stars": 17535
+        "stars": 17560
       }
     },
     {
@@ -14564,14 +14564,14 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 11796
+        "stars": 11828
       }
     },
     {
       "name": "rabbitmq",
       "file": {
         "path": "templates/rabbitmq.yaml",
-        "sha256": "62668226ea9938010d297105b63b770f44e99a3785f921345ed7a60104592db6"
+        "sha256": "c812a396797bd958e889b449bd36bb036595b8d527d1e1ed14a19bc01932d365"
       },
       "icon": {
         "path": "icons/rabbitmq.svg",
@@ -14596,7 +14596,7 @@
       "versions": [
         {
           "name": "4.3",
-          "release": "4.3.7",
+          "release": "4.3.8",
           "default": true
         }
       ],
@@ -14605,7 +14605,7 @@
       },
       "stats": {
         "added": "2026-09-17",
-        "stars": 13973
+        "stars": 13992
       }
     },
     {
@@ -14646,7 +14646,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 14792
+        "stars": 14918
       }
     },
     {
@@ -14688,7 +14688,7 @@
       },
       "stats": {
         "added": "2026-09-19",
-        "stars": 5221
+        "stars": 5271
       }
     },
     {
@@ -14739,7 +14739,7 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 5362
+        "stars": 5380
       }
     },
     {
@@ -14781,7 +14781,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 14465
+        "stars": 14518
       }
     },
     {
@@ -14833,14 +14833,14 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 45810
+        "stars": 46233
       }
     },
     {
       "name": "readeck",
       "file": {
         "path": "templates/readeck.yaml",
-        "sha256": "563e63afa2dba1c0f91a377c3cf2be9e0accba88aa9ec303b91bc5c6c05e45e9"
+        "sha256": "fd76b5a2daa30f74eceec2d34801affd31f94747a4670902e968696b0d98f80a"
       },
       "icon": {
         "path": "icons/readeck.svg",
@@ -14866,7 +14866,7 @@
       "versions": [
         {
           "name": "0.23",
-          "release": "0.23.5",
+          "release": "0.23.6",
           "default": true
         }
       ],
@@ -14919,7 +14919,7 @@
       },
       "stats": {
         "added": "2026-09-17",
-        "stars": 77519
+        "stars": 77808
       }
     },
     {
@@ -14966,7 +14966,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 8934
+        "stars": 8946
       }
     },
     {
@@ -15015,7 +15015,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 6082
+        "stars": 6103
       }
     },
     {
@@ -15057,7 +15057,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 12676
+        "stars": 12673
       }
     },
     {
@@ -15100,7 +15100,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 10690
+        "stars": 10712
       }
     },
     {
@@ -15141,7 +15141,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 3555
+        "stars": 3559
       }
     },
     {
@@ -15181,7 +15181,7 @@
       },
       "stats": {
         "added": "2026-09-17",
-        "stars": 1547
+        "stars": 1566
       }
     },
     {
@@ -15237,7 +15237,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 46511
+        "stars": 46530
       }
     },
     {
@@ -15289,14 +15289,14 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 14390
+        "stars": 14535
       }
     },
     {
       "name": "roundcube",
       "file": {
         "path": "templates/roundcube.yaml",
-        "sha256": "8a4412d2b8dd22c185ce0271c868d51515a6cee3597222b748acf0111b83b107"
+        "sha256": "b5ead08bc976e355fc32fe67c98a0154e3cf503aa4017f090486594a2f0ca3b5"
       },
       "icon": {
         "path": "icons/roundcube.svg",
@@ -15321,7 +15321,7 @@
       "versions": [
         {
           "name": "1.6",
-          "release": "1.6.21",
+          "release": "1.6.22",
           "default": true
         }
       ],
@@ -15330,7 +15330,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 7281
+        "stars": 7308
       }
     },
     {
@@ -15375,7 +15375,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 9351
+        "stars": 9384
       }
     },
     {
@@ -15439,7 +15439,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 47047
+        "stars": 47465
       }
     },
     {
@@ -15481,14 +15481,14 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 10750
+        "stars": 10844
       }
     },
     {
       "name": "rustfs",
       "file": {
         "path": "templates/rustfs.yaml",
-        "sha256": "77473eede4c461eeffcb0333d11ca2a0bea6d226f78ba7316459fbd0e7ba10fd"
+        "sha256": "a8742ba4da04d3b8d6f5ef54580f6ee8423567ce6a47d7592f0e3eaeaec07e16"
       },
       "icon": {
         "path": "icons/rustfs.svg",
@@ -15516,7 +15516,7 @@
       "versions": [
         {
           "name": "1.0",
-          "release": "1.0.6",
+          "release": "1.0.7",
           "default": true
         }
       ],
@@ -15525,14 +15525,14 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 36147
+        "stars": 36668
       }
     },
     {
       "name": "ryot",
       "file": {
         "path": "templates/ryot.yaml",
-        "sha256": "dd16bc23497be6c29cbecfd58db9feee5f75c7cbd290e9c961b4465edd8ef889"
+        "sha256": "505d671fe50d273e990c31bddb60a9503603da65c201ba076a389bc999b39ffe"
       },
       "icon": {
         "path": "icons/ryot.svg",
@@ -15567,7 +15567,7 @@
       "versions": [
         {
           "name": "10.5",
-          "release": "10.5.8",
+          "release": "10.5.9",
           "default": true
         }
       ],
@@ -15576,7 +15576,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 3669
+        "stars": 3680
       }
     },
     {
@@ -15617,14 +15617,14 @@
       },
       "stats": {
         "added": "2026-09-19",
-        "stars": 2424
+        "stars": 2425
       }
     },
     {
       "name": "scylladb",
       "file": {
         "path": "templates/scylladb.yaml",
-        "sha256": "ace105a3b325561ef8d9789e8bc240367eea390ec7864d89a94eedcba4796ee4"
+        "sha256": "a4c57514a336e7949a30612cc87a0d133e97930bcd725bd78bf78c358e7026da"
       },
       "icon": {
         "path": "icons/scylladb.svg",
@@ -15649,7 +15649,7 @@
       "versions": [
         {
           "name": "2026.3",
-          "release": "2026.3.5",
+          "release": "2026.3.6",
           "default": true
         }
       ],
@@ -15658,7 +15658,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 15834
+        "stars": 15859
       }
     },
     {
@@ -15764,7 +15764,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 39593
+        "stars": 40032
       }
     },
     {
@@ -15804,7 +15804,7 @@
       },
       "stats": {
         "added": "2026-09-17",
-        "stars": 36088
+        "stars": 36325
       }
     },
     {
@@ -15847,7 +15847,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 13246
+        "stars": 13387
       }
     },
     {
@@ -15898,7 +15898,7 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 14415
+        "stars": 14487
       }
     },
     {
@@ -15954,7 +15954,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 2231
+        "stars": 2237
       }
     },
     {
@@ -15998,14 +15998,14 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 12819
+        "stars": 12887
       }
     },
     {
       "name": "shlink",
       "file": {
         "path": "templates/shlink.yaml",
-        "sha256": "7872387c9c83aeab08d1465973b01c22195e1c7d869b71fc6aae6c07b0f3bbe3"
+        "sha256": "9a4c4ddb2800f96d6eb0ef91a878b7ee0af3b135b6d732dd595e301bd414da50"
       },
       "icon": {
         "path": "icons/shlink.svg",
@@ -16029,7 +16029,7 @@
       "versions": [
         {
           "name": "5.1",
-          "release": "5.1.8",
+          "release": "5.1.9",
           "default": true
         }
       ],
@@ -16038,14 +16038,14 @@
       },
       "stats": {
         "added": "2026-09-19",
-        "stars": 5427
+        "stars": 5452
       }
     },
     {
       "name": "shlink-postgres",
       "file": {
         "path": "templates/shlink-postgres.yaml",
-        "sha256": "c59cc4bfcaec2552b9c66bf5b38ac71d3023df0a3cc054fe58e9781279ca6911"
+        "sha256": "127023a23bcb04b971a4135a830d87db3a189f00f9d16ffd4274282898ac03e7"
       },
       "icon": {
         "path": "icons/shlink.svg",
@@ -16077,7 +16077,7 @@
       "versions": [
         {
           "name": "5.1",
-          "release": "5.1.8",
+          "release": "5.1.9",
           "default": true
         }
       ],
@@ -16086,7 +16086,7 @@
       },
       "stats": {
         "added": "2026-09-19",
-        "stars": 5427
+        "stars": 5452
       }
     },
     {
@@ -16136,7 +16136,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 3157
+        "stars": 3156
       }
     },
     {
@@ -16184,7 +16184,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 4701
+        "stars": 4864
       }
     },
     {
@@ -16230,14 +16230,14 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 6541
+        "stars": 6684
       }
     },
     {
       "name": "siyuan",
       "file": {
         "path": "templates/siyuan.yaml",
-        "sha256": "4499d13e71a44e8dbef9161ffef7a680e77a2c70ee0e5768274bd96e4a2a2e19"
+        "sha256": "5799240dfc0d449db4313e0ea6fa4a5e4f5e1ae2a7979dcef34f6cbb27c32a91"
       },
       "icon": {
         "path": "icons/siyuan.svg",
@@ -16268,7 +16268,7 @@
       "versions": [
         {
           "name": "3.8",
-          "release": "3.8.10",
+          "release": "3.8.12",
           "default": true
         }
       ],
@@ -16277,7 +16277,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 47255
+        "stars": 47469
       }
     },
     {
@@ -16325,7 +16325,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 15192
+        "stars": 15295
       }
     },
     {
@@ -16374,7 +16374,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 11184
+        "stars": 11228
       }
     },
     {
@@ -16415,7 +16415,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 17726
+        "stars": 17900
       }
     },
     {
@@ -16462,7 +16462,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 4178
+        "stars": 4210
       }
     },
     {
@@ -16506,7 +16506,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 15970
+        "stars": 16612
       }
     },
     {
@@ -16551,7 +16551,7 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 9072
+        "stars": 9122
       }
     },
     {
@@ -16594,7 +16594,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 96734
+        "stars": 97755
       }
     },
     {
@@ -16676,14 +16676,14 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 115080
+        "stars": 115651
       }
     },
     {
       "name": "supabase-postgres",
       "file": {
         "path": "templates/supabase-postgres.yaml",
-        "sha256": "eda6790420621f98877ece177830f673a783e4b2f94db5047fe62df8dd6d4eb6"
+        "sha256": "87648fb3ae7fd38e92a64cdaba651d8c94a7fdff547422500199573e44c96d9a"
       },
       "icon": {
         "path": "icons/postgres.svg",
@@ -16704,7 +16704,7 @@
       "versions": [
         {
           "name": "17",
-          "release": "17.12.0.000",
+          "release": "17.12.0.005",
           "default": true
         }
       ],
@@ -16763,7 +16763,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 75527
+        "stars": 75748
       }
     },
     {
@@ -16805,7 +16805,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 33312
+        "stars": 33380
       }
     },
     {
@@ -16876,7 +16876,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 1223
+        "stars": 1232
       }
     },
     {
@@ -16926,7 +16926,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 4800
+        "stars": 4833
       }
     },
     {
@@ -16968,7 +16968,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 90482
+        "stars": 91053
       }
     },
     {
@@ -17018,7 +17018,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 8738
+        "stars": 8755
       }
     },
     {
@@ -17061,7 +17061,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 25194
+        "stars": 25216
       }
     },
     {
@@ -17118,7 +17118,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 21994
+        "stars": 22039
       }
     },
     {
@@ -17162,7 +17162,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 10368
+        "stars": 10490
       }
     },
     {
@@ -17205,7 +17205,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 5577
+        "stars": 5602
       }
     },
     {
@@ -17270,7 +17270,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 24430
+        "stars": 24777
       }
     },
     {
@@ -17327,7 +17327,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 16035
+        "stars": 16152
       }
     },
     {
@@ -17367,14 +17367,14 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 398
+        "stars": 397
       }
     },
     {
       "name": "tika",
       "file": {
         "path": "templates/tika.yaml",
-        "sha256": "8686f90c054022a10d1d422e023c02d076dc146b3391bafbbd286f35ecd34fad"
+        "sha256": "33b66bcda496e6b9228f304a7289ce918d524c4c35f4477aaeb9d463ccd9e9bd"
       },
       "icon": {
         "path": "icons/tika.svg",
@@ -17402,7 +17402,7 @@
       "versions": [
         {
           "name": "3.3",
-          "release": "3.3.3.0",
+          "release": "3.3.3.1",
           "default": true
         },
         {
@@ -17415,14 +17415,14 @@
       },
       "stats": {
         "added": "2026-09-19",
-        "stars": 4150
+        "stars": 4170
       }
     },
     {
       "name": "timescaledb",
       "file": {
         "path": "templates/timescaledb.yaml",
-        "sha256": "86b695ba55cd6c8cf1b04689f8e4e27ec253480f1d019a28e5f8a470ff83ad87"
+        "sha256": "eb3806eb1885cd65a20b54edf05e9543c1da192c5b86c9c2e2ce443ec4c60ccf"
       },
       "icon": {
         "path": "icons/timescaledb.svg",
@@ -17459,7 +17459,7 @@
       "versions": [
         {
           "name": "2.30",
-          "release": "2.30.2",
+          "release": "2.30.3",
           "default": true,
           "variants": [
             "pg18",
@@ -17473,7 +17473,7 @@
       },
       "stats": {
         "added": "2026-09-17",
-        "stars": 23862
+        "stars": 23911
       }
     },
     {
@@ -17537,7 +17537,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 41230
+        "stars": 41332
       }
     },
     {
@@ -17588,7 +17588,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 8136
+        "stars": 8213
       }
     },
     {
@@ -17633,7 +17633,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 5769
+        "stars": 5790
       }
     },
     {
@@ -17676,7 +17676,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 38962
+        "stars": 39177
       }
     },
     {
@@ -17720,7 +17720,7 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 13513
+        "stars": 13558
       }
     },
     {
@@ -17786,7 +17786,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 60986
+        "stars": 61691
       }
     },
     {
@@ -17857,7 +17857,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 10630
+        "stars": 10656
       }
     },
     {
@@ -17902,7 +17902,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 27138
+        "stars": 27191
       }
     },
     {
@@ -17950,7 +17950,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 40178
+        "stars": 40490
       }
     },
     {
@@ -17998,7 +17998,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 14328
+        "stars": 14352
       }
     },
     {
@@ -18040,14 +18040,14 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 2559
+        "stars": 2569
       }
     },
     {
       "name": "uptime-kuma",
       "file": {
         "path": "templates/uptime-kuma.yaml",
-        "sha256": "bb51aadd59ff2681b46da8a46b0abb49c2e03eb7df8d270bef7a5692ea0e99fe"
+        "sha256": "153994314e153bc4b4e80ad1caf38b6a192de217dee92a3133c063845ed6d49d"
       },
       "icon": {
         "path": "icons/uptime-kuma.svg",
@@ -18072,7 +18072,7 @@
       "versions": [
         {
           "name": "2.5",
-          "release": "2.5.11",
+          "release": "2.5.12",
           "default": true
         }
       ],
@@ -18081,14 +18081,14 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 94464
+        "stars": 95047
       }
     },
     {
       "name": "uptime-kuma-mariadb",
       "file": {
         "path": "templates/uptime-kuma-mariadb.yaml",
-        "sha256": "ae0d805424ea7d3e15959d909621adca3d4c22ad42a7a6263af7f6388a74c190"
+        "sha256": "103b28d5628171f2f3d4ab186da24b99e181716a2b8b716e72d2c1661c87432f"
       },
       "icon": {
         "path": "icons/uptime-kuma.svg",
@@ -18121,7 +18121,7 @@
       "versions": [
         {
           "name": "2.5",
-          "release": "2.5.11",
+          "release": "2.5.12",
           "default": true
         }
       ],
@@ -18130,14 +18130,14 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 94464
+        "stars": 95047
       }
     },
     {
       "name": "valkey",
       "file": {
         "path": "templates/valkey.yaml",
-        "sha256": "ee29697776b67d663a30ca33b03420cae10ada3d87e71b3b7b82455a3b4bf300"
+        "sha256": "98c50c3bf183de11783ca3ec042a83e3afd8fb80ee23542521a2ed3459abbf65"
       },
       "icon": {
         "path": "icons/valkey.svg",
@@ -18162,12 +18162,12 @@
       "versions": [
         {
           "name": "9.1",
-          "release": "9.1.3",
+          "release": "9.1.4",
           "default": true
         },
         {
           "name": "8.1",
-          "release": "8.1.11"
+          "release": "8.1.12"
         }
       ],
       "requires": {
@@ -18175,7 +18175,7 @@
       },
       "stats": {
         "added": "2026-09-17",
-        "stars": 27724
+        "stars": 27933
       }
     },
     {
@@ -18220,7 +18220,7 @@
       },
       "stats": {
         "added": "2026-09-22",
-        "stars": 4043
+        "stars": 4038
       }
     },
     {
@@ -18263,7 +18263,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 36521
+        "stars": 36576
       }
     },
     {
@@ -18303,7 +18303,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 70818
+        "stars": 71854
       }
     },
     {
@@ -18351,7 +18351,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 70818
+        "stars": 71854
       }
     },
     {
@@ -18392,7 +18392,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 17989
+        "stars": 18024
       }
     },
     {
@@ -18438,7 +18438,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 16258
+        "stars": 16376
       }
     },
     {
@@ -18481,7 +18481,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 2516
+        "stars": 2563
       }
     },
     {
@@ -18525,7 +18525,7 @@
       },
       "stats": {
         "added": "2026-09-20",
-        "stars": 18112
+        "stars": 18253
       }
     },
     {
@@ -18579,7 +18579,7 @@
       "name": "wallabag",
       "file": {
         "path": "templates/wallabag.yaml",
-        "sha256": "a8a42f7d049d4eb8c975df9bb9d1929a52f3cec929f3df45c1dd791e836d3d8c"
+        "sha256": "6831d352dd0141c0060811a577c1f7cccbc6dd4ea46876cd0651b02dce0959c8"
       },
       "icon": {
         "path": "icons/wallabag.svg",
@@ -18604,7 +18604,7 @@
       "versions": [
         {
           "name": "2.6",
-          "release": "2.6.17",
+          "release": "2.6.19",
           "default": true
         }
       ],
@@ -18613,7 +18613,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 13063
+        "stars": 13076
       }
     },
     {
@@ -18657,7 +18657,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 8847
+        "stars": 8928
       }
     },
     {
@@ -18721,7 +18721,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 4071
+        "stars": 4090
       }
     },
     {
@@ -18764,7 +18764,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 16952
+        "stars": 16973
       }
     },
     {
@@ -18810,7 +18810,7 @@
       },
       "stats": {
         "added": "2026-10-07",
-        "stars": 35528
+        "stars": 35683
       }
     },
     {
@@ -18860,7 +18860,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 21174
+        "stars": 21180
       }
     },
     {
@@ -18903,7 +18903,7 @@
       "requiresCapabilities": true,
       "stats": {
         "added": "2026-09-20",
-        "stars": 27498
+        "stars": 27631
       }
     },
     {
@@ -18949,7 +18949,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 29303
+        "stars": 29419
       }
     },
     {
@@ -19000,7 +19000,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 18608
+        "stars": 18774
       }
     },
     {
@@ -19057,14 +19057,14 @@
       "requiresDockerApi": true,
       "stats": {
         "added": "2026-09-30",
-        "stars": 8203
+        "stars": 8305
       }
     },
     {
       "name": "wordpress",
       "file": {
         "path": "templates/wordpress.yaml",
-        "sha256": "113a408950210765dde5e9197f571e7e4f874a9c3a8318484b26504a35a9cea1"
+        "sha256": "527c3e89fe48322d200602939bd64e52f5ec1bd33d8b7328accfd03e9a0c3421"
       },
       "icon": {
         "path": "icons/wordpress.svg",
@@ -19093,7 +19093,7 @@
       "versions": [
         {
           "name": "7.1",
-          "release": "7.1.4",
+          "release": "7.1.5",
           "default": true
         }
       ],
@@ -19102,7 +19102,7 @@
       },
       "stats": {
         "added": "2026-09-18",
-        "stars": 21538
+        "stars": 21572
       }
     },
     {
@@ -19150,7 +19150,7 @@
       },
       "stats": {
         "added": "2026-09-28",
-        "stars": 3838
+        "stars": 3874
       }
     },
     {
@@ -19205,7 +19205,7 @@
       },
       "stats": {
         "added": "2026-09-28",
-        "stars": 3838
+        "stars": 3874
       }
     },
     {
@@ -19255,7 +19255,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 3503
+        "stars": 3532
       }
     },
     {
@@ -19325,7 +19325,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 15591
+        "stars": 15682
       }
     },
     {
@@ -19368,7 +19368,7 @@
       },
       "stats": {
         "added": "2026-09-21",
-        "stars": 3018
+        "stars": 3099
       }
     },
     {
@@ -19435,7 +19435,7 @@
       },
       "stats": {
         "added": "2026-09-30",
-        "stars": 26238
+        "stars": 26341
       }
     }
   ]
