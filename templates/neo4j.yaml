@@ -52,9 +52,9 @@ parameters:
 
 versions:
   - name: "5.26"
-    release: "5.26.33"
+    release: "5.26.34"
     default: true
-    image: neo4j:5.26.33-community-trixie
+    image: neo4j:5.26.34-community-trixie
 
 app:
   deployment:

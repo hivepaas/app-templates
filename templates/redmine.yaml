@@ -68,9 +68,9 @@ dependencies:
 
 versions:
   - name: "6.1"
-    release: "6.1.6"
+    release: "6.1.7"
     default: true
-    image: redmine:6.1.6
+    image: redmine:6.1.7
 
 app:
   deployment:
