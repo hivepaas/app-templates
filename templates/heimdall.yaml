@@ -68,9 +68,9 @@ parameters:
 
 versions:
   - name: "2.8"
-    release: "2.8.4"
+    release: "2.8.5"
     default: true
-    image: lscr.io/linuxserver/heimdall:v2.8.4-ls371
+    image: lscr.io/linuxserver/heimdall:v2.8.5-ls376
 
 app:
   deployment:

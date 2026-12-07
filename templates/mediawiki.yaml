@@ -123,9 +123,9 @@ dependencies:
 
 versions:
   - name: "1.46"
-    release: "1.46.2"
+    release: "1.46.4"
     default: true
-    image: mediawiki:1.46.2
+    image: mediawiki:1.46.4
 
 app:
   deployment:
