@@ -95,9 +95,9 @@ dependencies:
 
 versions:
   - name: "10.0"
-    release: "10.0.12"
+    release: "10.0.13"
     default: true
-    image: espocrm/espocrm:10.0.12-apache
+    image: espocrm/espocrm:10.0.13-apache
 
 app:
   deployment:

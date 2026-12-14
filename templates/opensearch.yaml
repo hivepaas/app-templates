@@ -97,8 +97,8 @@ versions:
     default: true
     image: opensearchproject/opensearch:3.8.0
   - name: "2.19"
-    release: "2.19.7"
-    image: opensearchproject/opensearch:2.19.7
+    release: "2.19.8"
+    image: opensearchproject/opensearch:2.19.8
 
 app:
   deployment:

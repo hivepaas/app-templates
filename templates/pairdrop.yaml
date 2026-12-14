@@ -58,9 +58,9 @@ parameters:
 
 versions:
   - name: "1.11"
-    release: "1.11.2"
+    release: "1.11.3"
     default: true
-    image: ghcr.io/schlagmichdoch/pairdrop:v1.11.2
+    image: ghcr.io/schlagmichdoch/pairdrop:v1.11.3
 
 app:
   deployment:
