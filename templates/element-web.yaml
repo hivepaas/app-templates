@@ -62,9 +62,9 @@ parameters:
 
 versions:
   - name: "1.12"
-    release: "1.12.35"
+    release: "1.12.36"
     default: true
-    image: vectorim/element-web:v1.12.35
+    image: vectorim/element-web:v1.12.36
 
 app:
   deployment:

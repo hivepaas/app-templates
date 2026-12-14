@@ -71,9 +71,9 @@ parameters:
 
 versions:
   - name: "3.7"
-    release: "3.7.10"
+    release: "3.7.11"
     default: true
-    image: grafana/loki:3.7.10
+    image: grafana/loki:3.7.11
 
 app:
   deployment:
