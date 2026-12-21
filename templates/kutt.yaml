@@ -71,9 +71,9 @@ parameters:
 
 versions:
   - name: "3.2"
-    release: "3.2.6"
+    release: "3.2.7"
     default: true
-    image: kutt/kutt:v3.2.6
+    image: kutt/kutt:v3.2.7
 
 app:
   deployment:
