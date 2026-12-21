@@ -114,9 +114,9 @@ dependencies:
 
 versions:
   - name: "3.2"
-    release: "3.2.1"
+    release: "3.2.2"
     default: true
-    image: ghcr.io/plausible/community-edition:v3.2.1
+    image: ghcr.io/plausible/community-edition:v3.2.2
 
 app:
   deployment:
