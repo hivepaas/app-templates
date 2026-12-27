@@ -107,7 +107,7 @@ dependencies:
   - name: cache
     title: Cache
     template: redis
-    version: "8.10"
+    version: "8.12"
 
 versions:
   - name: "13.0"

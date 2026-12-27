@@ -92,13 +92,13 @@ parameters:
     type: volume
 
 versions:
-  - name: "3.8"
-    release: "3.8.0"
+  - name: "3.10"
+    release: "3.10.1"
     default: true
-    image: opensearchproject/opensearch:3.8.0
+    image: opensearchproject/opensearch:3.10.1
   - name: "2.19"
-    release: "2.19.7"
-    image: opensearchproject/opensearch:2.19.7
+    release: "2.19.9"
+    image: opensearchproject/opensearch:2.19.9
 
 app:
   deployment:

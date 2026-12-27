@@ -107,7 +107,7 @@ dependencies:
   - name: cache
     title: Job queue
     template: redis
-    version: "8.10"
+    version: "8.12"
     params:
       # It holds Sidekiq's queue: Redis refuses writes when full rather than lose a job.
       evictionPolicy: noeviction

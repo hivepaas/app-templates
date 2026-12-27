@@ -142,7 +142,7 @@ dependencies:
   - name: cache
     title: Redis
     template: redis
-    version: "8.10"
+    version: "8.12"
     params:
       # It holds the ingestion queue, so evicting a key would lose events rather than a
       # cached value.

@@ -3,7 +3,7 @@
 # template's own images, with the template's WAL-G artifact, against an S3 store
 # (SeaweedFS). Each major is a set of throwaway containers, removed afterwards.
 #
-#   scripts/test/walg/run.sh [17] [18]     both when none is given
+#   scripts/test/walg/run.sh [17] [18] [19]     all when none is given
 #
 # Needs docker, python3 with PyYAML, jq, curl and sha256sum. The containers are
 # plain ones on a network of their own: nothing is deployed to a swarm.
@@ -702,7 +702,7 @@ print(next(v['image'] for v in d['versions'] if v['name']==sys.argv[2]))" "$temp
 }
 
 majors=("$@")
-if [ ${#majors[@]} = 0 ]; then majors=(17 18); fi
+if [ ${#majors[@]} = 0 ]; then majors=(17 18 19); fi
 prepare_bin
 start_s3
 for major in "${majors[@]}"; do run_major "$major"; done

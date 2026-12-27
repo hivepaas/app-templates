@@ -54,10 +54,10 @@ parameters:
     type: volume
 
 versions:
-  - name: "10.0"
-    release: "10.0.1"
+  - name: "10.4"
+    release: "10.4.0"
     default: true
-    image: questdb/questdb:10.0.1
+    image: questdb/questdb:10.4.0
 
 app:
   deployment:

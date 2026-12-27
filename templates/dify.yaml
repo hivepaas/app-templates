@@ -181,7 +181,7 @@ dependencies:
   - name: cache
     title: Cache and job queue
     template: redis
-    version: "8.10"
+    version: "8.12"
     params:
       # It holds Celery's queue: Redis refuses writes when full rather than lose a job.
       evictionPolicy: noeviction

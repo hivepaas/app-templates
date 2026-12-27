@@ -108,6 +108,9 @@ parameters:
     type: volume
 
 versions:
+  - name: "2.2"
+    release: "2.2.1"
+    image: ghcr.io/dragonflydb/dragonfly:v2.2.1
   - name: "1.40"
     release: "1.40.2"
     default: true

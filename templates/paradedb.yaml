@@ -82,11 +82,11 @@ parameters:
     type: volume
 
 versions:
-  - name: "0.25"
-    release: "0.25.11"
+  - name: "0.28"
+    release: "0.28.4"
     default: true
     # Built on the PostgreSQL 18 image.
-    image: paradedb/paradedb:0.25.11-pg18
+    image: paradedb/paradedb:0.28.4-pg18
 
 app:
   deployment:

@@ -60,10 +60,10 @@ parameters:
     type: volume
 
 versions:
-  - name: "2026.3"
-    release: "2026.3.5"
+  - name: "2026.4"
+    release: "2026.4.2"
     default: true
-    image: scylladb/scylla:2026.3.5
+    image: scylladb/scylla:2026.4.2
 
 app:
   deployment:

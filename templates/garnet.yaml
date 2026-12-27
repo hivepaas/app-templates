@@ -85,10 +85,10 @@ parameters:
     type: volume
 
 versions:
-  - name: "2.1"
-    release: "2.1.8"
+  - name: "2.2"
+    release: "2.2.15"
     default: true
-    image: ghcr.io/microsoft/garnet:2.1.8
+    image: ghcr.io/microsoft/garnet:2.2.15
 
 app:
   deployment:

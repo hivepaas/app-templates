@@ -160,6 +160,11 @@ variants:
     description: Based on glibc, for extensions built against it
 
 versions:
+  - name: "19"
+    release: "19.0"
+    images:
+      alpine: postgres:19.0-alpine3.25
+      debian: postgres:19.0-trixie
   - name: "18"
     release: "18.7"
     default: true
@@ -177,18 +182,6 @@ versions:
           storage:
             mounts:
               # Before 18, the image keeps its data directly in /var/lib/postgresql/data.
-              /var/lib/postgresql: null
-              /var/lib/postgresql/data: {type: volume, source: "${{ params.dataVolume }}"}
-  - name: "16"
-    release: "16.16"
-    images:
-      alpine: postgres:16.16-alpine3.24
-      debian: postgres:16.16-trixie
-    override:
-      app:
-        deployment:
-          storage:
-            mounts:
               /var/lib/postgresql: null
               /var/lib/postgresql/data: {type: volume, source: "${{ params.dataVolume }}"}
 

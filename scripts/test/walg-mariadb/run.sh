@@ -3,7 +3,7 @@
 # template's own images, with the template's WAL-G artifact, against an S3 store
 # (SeaweedFS). Each version is a set of throwaway containers, removed afterwards.
 #
-#   scripts/test/walg-mariadb/run.sh [11.8] [11.4]     both when none is given
+#   scripts/test/walg-mariadb/run.sh [12.3] [11.8] [11.4]     all when none is given
 #   ONLY=replicas scripts/test/walg-mariadb/run.sh 11.8   one of the tests that
 #                                                       stand alone
 #
@@ -934,7 +934,7 @@ print(next(v['image'] for v in d['versions'] if v['name']==sys.argv[2]))" "$temp
 }
 
 versions=("$@")
-if [ ${#versions[@]} = 0 ]; then versions=(11.8 11.4); fi
+if [ ${#versions[@]} = 0 ]; then versions=(12.3 11.8 11.4); fi
 prepare_bin
 start_s3
 for version in "${versions[@]}"; do run_version "$version"; done

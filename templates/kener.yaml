@@ -94,7 +94,7 @@ dependencies:
   - name: redis
     title: Queues and cache
     template: valkey
-    version: "9.1"
+    version: "9.2"
     params:
       evictionPolicy: noeviction
 

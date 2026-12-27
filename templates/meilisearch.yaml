@@ -52,10 +52,10 @@ parameters:
     type: volume
 
 versions:
-  - name: "1.53"
-    release: "1.53.3"
+  - name: "1.60"
+    release: "1.60.2"
     default: true
-    image: getmeili/meilisearch:v1.53.3
+    image: getmeili/meilisearch:v1.60.2
 
 app:
   deployment:

@@ -202,6 +202,25 @@ last in the Popular and Trending orders.
 To try a template in a local HivePaaS before publishing it, start the backend with
 `HP_TEMPLATES_DIR=../app-templates` (development environment only).
 
+### Testing a version before adding it
+
+`scripts/test/deploy/run.sh` deploys template versions and checks that each comes up
+healthy and stays so: its first deployment finishes, then every instance is running,
+which for an app with a health check means the check passes. It runs against the
+end-to-end environment of the hivepaas repository, a throwaway HivePaaS in Docker
+that reads this checkout:
+
+```bash
+(cd ../hivepaas/web/e2e && yarn env:up)
+scripts/test/deploy/run.sh postgres:19 postgres:19:debian mongodb:9.0
+(cd ../hivepaas/web/e2e && yarn env:down)
+```
+
+Run it for every version line a change adds or moves to a new release line. A replica
+needs its primary prepared by hand and a managed template its archive store, so those
+are tested with `scripts/test/walg/run.sh` and `scripts/test/walg-mariadb/run.sh`
+instead.
+
 ## Publishing
 
 1. Open a pull request. CI lints every template and checks `index.json` is current.

@@ -71,7 +71,7 @@ dependencies:
   - name: cache
     title: Store
     template: valkey
-    version: "9.1"
+    version: "9.2"
     params:
       # It holds the site keys and their secrets, not a cache: Valkey refuses writes when
       # it is full rather than evict one.

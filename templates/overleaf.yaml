@@ -131,7 +131,7 @@ dependencies:
   - name: redis
     title: Sessions and editing state
     template: valkey
-    version: "9.1"
+    version: "9.2"
     params:
       evictionPolicy: noeviction
 

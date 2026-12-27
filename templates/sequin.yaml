@@ -102,7 +102,7 @@ dependencies:
   - name: cache
     title: Redis
     template: redis
-    version: "8.10"
+    version: "8.12"
     params:
       # Sequin's own state, which it needs back after a restart: nothing may be evicted.
       evictionPolicy: noeviction

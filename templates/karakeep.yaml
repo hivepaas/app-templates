@@ -78,7 +78,7 @@ dependencies:
   - name: search
     title: Search index
     template: meilisearch
-    version: "1.53"
+    version: "1.60"
 
 versions:
   - name: "0.33"

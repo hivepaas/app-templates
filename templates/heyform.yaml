@@ -142,7 +142,7 @@ dependencies:
   - name: cache
     title: Redis
     template: redis
-    version: "8.10"
+    version: "8.12"
     params:
       # It holds the sessions and the job queue, so evicting a key would sign people out
       # or lose work rather than drop a cached value.

@@ -93,6 +93,9 @@ artifacts:
         size: 57671960
 
 versions:
+  - name: "19"
+    release: "19.0"
+    image: postgres:19.0-trixie
   - name: "18"
     release: "18.7"
     default: true
