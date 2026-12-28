@@ -93,9 +93,9 @@ parameters:
 
 versions:
   - name: "1.2"
-    release: "1.2.2-BETA"
+    release: "1.2.3"
     default: true
-    image: nexterm/aio:1.2.2-BETA
+    image: nexterm/aio:1.2.3-BETA
 
 app:
   deployment:

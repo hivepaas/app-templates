@@ -95,9 +95,9 @@ dependencies:
 
 versions:
   - name: "5.2"
-    release: "5.2.5"
+    release: "5.2.6"
     default: true
-    image: erseco/alpine-moodle:v5.2.5
+    image: erseco/alpine-moodle:v5.2.6
 
 app:
   deployment:

@@ -100,9 +100,9 @@ dependencies:
 
 versions:
   - name: "2.0"
-    release: "2.0.3"
+    release: "2.0.4"
     default: true
-    image: apache/answer:2.0.3
+    image: apache/answer:2.0.4
 
 app:
   deployment:

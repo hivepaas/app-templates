@@ -102,9 +102,9 @@ parameters:
 
 versions:
   - name: "1.6"
-    release: "1.6.21"
+    release: "1.6.22"
     default: true
-    image: roundcube/roundcubemail:1.6.21-apache
+    image: roundcube/roundcubemail:1.6.22-apache
 
 app:
   deployment:

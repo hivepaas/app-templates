@@ -63,9 +63,9 @@ dependencies:
 
 versions:
   - name: "2.5"
-    release: "2.5.317"
+    release: "2.5.318"
     default: true
-    image: requarks/wiki:2.5.317
+    image: requarks/wiki:2.5.318
 
 app:
   deployment:
