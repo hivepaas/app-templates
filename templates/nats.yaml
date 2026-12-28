@@ -67,9 +67,9 @@ parameters:
 
 versions:
   - name: "2.15"
-    release: "2.15.3"
+    release: "2.15.4"
     default: true
-    image: nats:2.15.3-alpine3.22
+    image: nats:2.15.4-alpine3.25
 
 app:
   deployment:

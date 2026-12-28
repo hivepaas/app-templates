@@ -100,9 +100,9 @@ parameters:
 
 versions:
   - name: "6.2"
-    release: "6.2.3"
+    release: "6.2.4"
     default: true
-    image: plone/plone-backend:6.2.3
+    image: plone/plone-backend:6.2.4
 
 app:
   deployment:

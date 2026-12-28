@@ -76,9 +76,9 @@ parameters:
 
 versions:
   - name: "3.5"
-    release: "3.5.3"
+    release: "3.5.4"
     default: true
-    image: couchdb:3.5.3
+    image: couchdb:3.5.4
 
 app:
   deployment:

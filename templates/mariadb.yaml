@@ -66,12 +66,12 @@ parameters:
 
 versions:
   - name: "11.8"
-    release: "11.8.9"
+    release: "11.8.10"
     default: true
-    image: mariadb:11.8.9-noble
+    image: mariadb:11.8.10-noble
   - name: "11.4"
-    release: "11.4.13"
-    image: mariadb:11.4.13-noble
+    release: "11.4.14"
+    image: mariadb:11.4.14-noble
 
 app:
   deployment:
