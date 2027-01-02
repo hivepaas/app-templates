@@ -108,7 +108,7 @@ dependencies:
   - name: redis
     title: Queue and cache
     template: valkey
-    version: "9.1"
+    version: "9.2"
     params:
       # The task queue lives here too: nothing may be evicted.
       evictionPolicy: noeviction

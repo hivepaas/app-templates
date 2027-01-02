@@ -62,7 +62,7 @@ dependencies:
   - name: cache
     title: Cache
     template: valkey
-    version: "9.1"
+    version: "9.2"
 
 parameters:
   - name: domain

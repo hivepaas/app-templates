@@ -133,11 +133,11 @@ dependencies:
   - name: redis
     title: Redis
     template: redis
-    version: "8.10"
+    version: "8.12"
   - name: mq
     title: Job queue
     template: rabbitmq
-    version: "4.3"
+    version: "4.4"
     params:
       username: zulip
       vhost: zulip

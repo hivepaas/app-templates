@@ -127,7 +127,7 @@ dependencies:
   - name: broker
     title: Broker
     template: valkey
-    version: "9.1"
+    version: "9.2"
   - name: gotenberg
     title: Document conversion
     template: gotenberg

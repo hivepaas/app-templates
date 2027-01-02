@@ -127,7 +127,7 @@ dependencies:
   - name: redis
     title: Job queue
     template: valkey
-    version: "9.1"
+    version: "9.2"
     params:
       # The job queue lives here: nothing may be evicted.
       evictionPolicy: noeviction

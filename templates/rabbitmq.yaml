@@ -60,10 +60,10 @@ parameters:
     type: volume
 
 versions:
-  - name: "4.3"
-    release: "4.3.7"
+  - name: "4.4"
+    release: "4.4.2"
     default: true
-    image: rabbitmq:4.3.7-management-alpine
+    image: rabbitmq:4.4.2-management-alpine
 
 app:
   deployment:

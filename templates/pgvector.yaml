@@ -87,6 +87,12 @@ variants:
     title: PostgreSQL 16
 
 versions:
+  - name: "1.0"
+    release: "1.0.0"
+    images:
+      pg18: pgvector/pgvector:1.0.0-pg18-trixie
+      pg17: pgvector/pgvector:1.0.0-pg17-trixie
+      pg16: pgvector/pgvector:1.0.0-pg16-trixie
   - name: "0.8"
     release: "0.8.7"
     default: true

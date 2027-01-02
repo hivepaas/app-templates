@@ -90,14 +90,14 @@ dependencies:
   - name: cache
     title: Cache
     template: redis
-    version: "8.10"
+    version: "8.12"
     params:
       evictionPolicy: allkeys-lru
       persistence: none
   - name: queue
     title: Job queue
     template: redis
-    version: "8.10"
+    version: "8.12"
     params:
       # It holds the job queue: Redis refuses writes when full rather than lose a job.
       evictionPolicy: noeviction

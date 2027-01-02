@@ -121,10 +121,10 @@ parameters:
     min: 128MB
 
 versions:
-  - name: "9.0"
-    release: "9.0.4"
+  - name: "9.1"
+    release: "9.1.1"
     default: true
-    image: varnish:9.0.4
+    image: varnish:9.1.1
 
 app:
   deployment:

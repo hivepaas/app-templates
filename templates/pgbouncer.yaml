@@ -103,10 +103,10 @@ parameters:
     min: 32MB
 
 versions:
-  - name: "1.25"
-    release: "1.25.2"
+  - name: "1.26"
+    release: "1.26.2"
     default: true
-    image: edoburu/pgbouncer:v1.25.2-p0
+    image: edoburu/pgbouncer:v1.26.2-p0
 
 app:
   deployment:

@@ -106,10 +106,10 @@ parameters:
     type: volume
 
 versions:
-  - name: "26.2"
-    release: "26.2.7"
+  - name: "26.3"
+    release: "26.3.2"
     default: true
-    image: redpandadata/redpanda:v26.2.7
+    image: redpandadata/redpanda:v26.3.2
 
 app:
   deployment:

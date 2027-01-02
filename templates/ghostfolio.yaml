@@ -88,7 +88,7 @@ dependencies:
   - name: redis
     title: Cache
     template: valkey
-    version: "9.1"
+    version: "9.2"
 
 versions:
   - name: "3.70"

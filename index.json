@@ -440,7 +440,7 @@
       "name": "activepieces",
       "file": {
         "path": "templates/activepieces.yaml",
-        "sha256": "72820a4441818f7467f0cec02ec549d5c05a9601e35f35b5d54ef3c4762070f3"
+        "sha256": "70cc4e80968aeba3a3df9581b53baa88a127b8ca432fe3337d33067e2857b86c"
       },
       "icon": {
         "path": "icons/activepieces.svg",
@@ -626,7 +626,7 @@
       "name": "affine",
       "file": {
         "path": "templates/affine.yaml",
-        "sha256": "e7acaf52016c8766bc98b54cc540dcd6f7c9d7c7dca813059d5279f20bd2ab74"
+        "sha256": "631482fcb8f973178a78dc4547d8dc139b3f43bed65ddee3004575653c6c5e97"
       },
       "icon": {
         "path": "icons/affine.svg",
@@ -1289,7 +1289,7 @@
       "name": "authentik",
       "file": {
         "path": "templates/authentik.yaml",
-        "sha256": "38e83cdd5359f45e8fab7a64454f6ee981f95e33b455092dfc1d4a43852c7daa"
+        "sha256": "ada142dc8835cab87b384a0c88388cc39ba74fb4732be87e8431324d40d25482"
       },
       "icon": {
         "path": "icons/authentik.svg",
@@ -1432,7 +1432,7 @@
       "name": "baserow",
       "file": {
         "path": "templates/baserow.yaml",
-        "sha256": "57b038a76b1fd4d010461726bb5acc09a3ca372e698d787dd5e387b11495ecbb"
+        "sha256": "92eb5396930eaebb529226812910ca6b985012a2e42af9225e2fe9a30cf16870"
       },
       "icon": {
         "path": "icons/baserow.svg",
@@ -2005,7 +2005,7 @@
       "name": "cap",
       "file": {
         "path": "templates/cap.yaml",
-        "sha256": "b2ad83b173037c80084c889ff2f782806a45a23250a02a7f99cb33ea69cbfc2a"
+        "sha256": "bfba10fbe029c2ba7de52324b531b33b3edae7566d4344e05ed55d5c7c5deeed"
       },
       "icon": {
         "path": "icons/cap.png",
@@ -2100,7 +2100,7 @@
       "name": "chatwoot",
       "file": {
         "path": "templates/chatwoot.yaml",
-        "sha256": "d4a0968a2c117a57efe32b13404f2435deb9621714871839286b24be810cb3ed"
+        "sha256": "70b1936894798306567f1b134251632dc0126082d6ba8d774c621cf801288ace"
       },
       "icon": {
         "path": "icons/chatwoot.svg",
@@ -2212,7 +2212,7 @@
       "name": "clickhouse",
       "file": {
         "path": "templates/clickhouse.yaml",
-        "sha256": "e8b775d702d2480ef38f888701f15e7fcef0f6e8fad14340fd50943f06b07c59"
+        "sha256": "f1c480c62e6c34a94f4374cd4c0e306bf8938881e02f5295e4fccfa9d06a192d"
       },
       "icon": {
         "path": "icons/clickhouse.svg",
@@ -2238,12 +2238,12 @@
       "versions": [
         {
           "name": "26.8",
-          "release": "26.8.36.3",
+          "release": "26.8.61.11",
           "default": true
         },
         {
           "name": "26.3",
-          "release": "26.3.62.3"
+          "release": "26.3.77.6"
         }
       ],
       "requires": {
@@ -2564,7 +2564,7 @@
       "name": "couchdb",
       "file": {
         "path": "templates/couchdb.yaml",
-        "sha256": "7f80ff04d02b03b868063379dc38bb0b796ec29751ce2615a91d3a6ea1822d5f"
+        "sha256": "4fe2b52835c311031cfa548be3d0aeb2c57a67d21451751789e4a80792a6bbbe"
       },
       "icon": {
         "path": "icons/couchdb.svg",
@@ -2588,7 +2588,7 @@
       "versions": [
         {
           "name": "3.5",
-          "release": "3.5.3",
+          "release": "3.5.4",
           "default": true
         }
       ],
@@ -2604,7 +2604,7 @@
       "name": "cratedb",
       "file": {
         "path": "templates/cratedb.yaml",
-        "sha256": "7bdf5b4d950a782a9382ce76b163aaa0fb5fc43d71c5bad7e593b8c7b183e611"
+        "sha256": "2ca1d6887a71dc6de839fae5b0cb9353941194b9ce3798a2fe947464eb23300a"
       },
       "icon": {
         "path": "icons/cratedb.svg",
@@ -2632,8 +2632,8 @@
       "license": "Apache-2.0",
       "versions": [
         {
-          "name": "6.4",
-          "release": "6.4.7",
+          "name": "6.5",
+          "release": "6.5.3",
           "default": true
         }
       ],
@@ -2875,7 +2875,7 @@
       "name": "dify",
       "file": {
         "path": "templates/dify.yaml",
-        "sha256": "1aa02eba685af35540aee62cae1f99cdb24f88adb73ef133ec66e463d2cd491b"
+        "sha256": "f29ee131393eb9b110f9a17ff6c896664f6b956e8d11800decf6521ac5297dee"
       },
       "icon": {
         "path": "icons/dify.svg",
@@ -3031,7 +3031,7 @@
       "name": "docmost",
       "file": {
         "path": "templates/docmost.yaml",
-        "sha256": "f509171134d7a2e1bd64546cdb61a77b24b2620ada544e500b2c93cf180041ec"
+        "sha256": "04295f6b4618edd187895aa6f2a6cf936c16ccc4a3c922e00d2edb95cbd0eaeb"
       },
       "icon": {
         "path": "icons/docmost.svg",
@@ -3278,7 +3278,7 @@
       "name": "dolt",
       "file": {
         "path": "templates/dolt.yaml",
-        "sha256": "175c68b6f572e3b4150779257cff3018fd92c8c53d988295dae603a80607a886"
+        "sha256": "ce0a5bd95649391e86c8973045529c5217631a6dc411423b0185455d1be0d11f"
       },
       "icon": {
         "path": "icons/dolt.svg",
@@ -3302,8 +3302,8 @@
       "license": "Apache-2.0",
       "versions": [
         {
-          "name": "2.3",
-          "release": "2.3.5",
+          "name": "2.9",
+          "release": "2.9.1",
           "default": true
         }
       ],
@@ -3319,7 +3319,7 @@
       "name": "dragonfly",
       "file": {
         "path": "templates/dragonfly.yaml",
-        "sha256": "d2115677b6c5c61250772b3f3705f4da5ae210ed95014270fc16f10983414be9"
+        "sha256": "7b1080dae78d5331a420b467fcc4fef4c83eec5e99df753578cccf37cd7271c7"
       },
       "icon": {
         "path": "icons/dragonfly.svg",
@@ -3343,6 +3343,10 @@
       ],
       "license": "BUSL-1.1",
       "versions": [
+        {
+          "name": "2.2",
+          "release": "2.2.1"
+        },
         {
           "name": "1.40",
           "release": "1.40.2",
@@ -3629,7 +3633,7 @@
       "name": "erpnext",
       "file": {
         "path": "templates/erpnext.yaml",
-        "sha256": "7921e0428f886c17a4e1db466bab2a0246ca7b65dc8ea04485de63a052df53ff"
+        "sha256": "364b7ec8411bd710654fdd0c6c726a4a2a315cd2f51664b435c44c1586a9dd78"
       },
       "icon": {
         "path": "icons/erpnext.svg",
@@ -3812,7 +3816,7 @@
       "name": "etcd",
       "file": {
         "path": "templates/etcd.yaml",
-        "sha256": "6b1f1ccf762bf47e7e4106b5c56368e332e93bc4654bc71b078fffd857446a35"
+        "sha256": "5afb42d62073704b671e8d0937e3accef5fd1bf55f2388354435d3e9f207d1b1"
       },
       "icon": {
         "path": "icons/etcd.svg",
@@ -3837,13 +3841,13 @@
       "license": "Apache-2.0",
       "versions": [
         {
-          "name": "3.6",
-          "release": "3.6.16",
+          "name": "3.7",
+          "release": "3.7.5",
           "default": true
         },
         {
           "name": "3.5",
-          "release": "3.5.35"
+          "release": "3.5.37"
         }
       ],
       "requires": {
@@ -4661,7 +4665,7 @@
       "name": "formbricks",
       "file": {
         "path": "templates/formbricks.yaml",
-        "sha256": "113fede43c18c1b31834326a60c4b024ef6f5b05354d69c0bc667211c6f94bd3"
+        "sha256": "a07898527a3f95ebdeb6f9963c268d711533d3086a0b90f1c791de1a13df4559"
       },
       "icon": {
         "path": "icons/formbricks.svg",
@@ -4994,7 +4998,7 @@
       "name": "garnet",
       "file": {
         "path": "templates/garnet.yaml",
-        "sha256": "0f44fe2548437eda2f0db1bdbbd5976992e9f0ddc3488c4723c5eded9b8fa905"
+        "sha256": "32061b014aae11fa5246f4dc06c2868cf480ad074b2d0df93438a743a7770817"
       },
       "icon": {
         "path": "icons/garnet.svg",
@@ -5021,8 +5025,8 @@
       "license": "MIT",
       "versions": [
         {
-          "name": "2.1",
-          "release": "2.1.8",
+          "name": "2.2",
+          "release": "2.2.15",
           "default": true
         }
       ],
@@ -5126,7 +5130,7 @@
       "name": "ghostfolio",
       "file": {
         "path": "templates/ghostfolio.yaml",
-        "sha256": "d34a825da5e08972027346923ae8ef1e63a004fc8fa2c6970083a7a29ea0f940"
+        "sha256": "5d42d334786204914be165bc2f1c87210387ea6ad56a40008eb9ea5a99c7c553"
       },
       "icon": {
         "path": "icons/ghostfolio.svg",
@@ -5399,7 +5403,7 @@
       "name": "glitchtip",
       "file": {
         "path": "templates/glitchtip.yaml",
-        "sha256": "0f2cd9a4b13e68f9882a6517e8e49b0de73cc6fa87153c457edb0483853c5388"
+        "sha256": "6bf198271a7e352e8684a5eb4d60df95eef57a9aa55fc0316215b9142eb59516"
       },
       "icon": {
         "path": "icons/glitchtip.svg",
@@ -5861,7 +5865,7 @@
       "name": "gramps-web",
       "file": {
         "path": "templates/gramps-web.yaml",
-        "sha256": "66fe175a780a3203e553561bfc0716365531e1241345023064f852e0f0c174b0"
+        "sha256": "215822e7a829341ec44a00333485dc8447454137d49c877c0c4b42f610106048"
       },
       "icon": {
         "path": "icons/gramps-web.png",
@@ -5954,7 +5958,7 @@
       "name": "greptimedb",
       "file": {
         "path": "templates/greptimedb.yaml",
-        "sha256": "d3c4914ad39acc6761a481a117ba165a05a09799a9eed9b60948525801120772"
+        "sha256": "80cba24490a1edab424733d389bdbf289a13a339d9ff0408f2c24782f3a84201"
       },
       "icon": {
         "path": "icons/greptimedb.svg",
@@ -5983,8 +5987,8 @@
       "license": "Apache-2.0",
       "versions": [
         {
-          "name": "1.2",
-          "release": "1.2.1",
+          "name": "1.3",
+          "release": "1.3.3",
           "default": true
         }
       ],
@@ -6086,7 +6090,7 @@
       "name": "growthbook",
       "file": {
         "path": "templates/growthbook.yaml",
-        "sha256": "c5d9824a493236c41cbcf17758d389cae9fd903982625a8eeb87de53466758b2"
+        "sha256": "9ab5ad8ca31bda2c28ed3fb0e3d48e97113c238c6bd5d58a01bc9566e8513213"
       },
       "icon": {
         "path": "icons/growthbook.png",
@@ -6405,7 +6409,7 @@
       "name": "heyform",
       "file": {
         "path": "templates/heyform.yaml",
-        "sha256": "bae05666b56f0b152f93c5fc10efd5d58fe002e7c3f66956ea4259e519e3cd09"
+        "sha256": "634a63df927563ded5c4e17213ce56bfbc389e8491b61bf5f488649e2d964dde"
       },
       "icon": {
         "path": "icons/heyform.svg",
@@ -6462,7 +6466,7 @@
       "name": "hi-events",
       "file": {
         "path": "templates/hi-events.yaml",
-        "sha256": "6efcc0e319c3f4aa918f3a84242353209cf13b7486963a19f7d1dd1a34b8b458"
+        "sha256": "b47cd9b5bb805e76bc22a10fcdec50b065d9a13fa971485e89ed41abb59e5430"
       },
       "icon": {
         "path": "icons/hi-events.svg",
@@ -6884,7 +6888,7 @@
       "name": "immich",
       "file": {
         "path": "templates/immich.yaml",
-        "sha256": "af15001107552b4b135b8cb090aeca1315183cda853868f0fc65010ab74fa1e3"
+        "sha256": "77e69eb11a07cbc794d3998ac87358ea15ccd3e91a085a70629f09dae2259d10"
       },
       "icon": {
         "path": "icons/immich.svg",
@@ -6985,7 +6989,7 @@
       "name": "infisical",
       "file": {
         "path": "templates/infisical.yaml",
-        "sha256": "3c4315dc56fada2f37d2e2e9da8f976ff60b44cd1a36a82d9e2facb9cf470c17"
+        "sha256": "9f750076cc0412b54980496c6136f15d864f2dae7167c2ec09a06e4a1a5d80b3"
       },
       "icon": {
         "path": "icons/infisical.svg",
@@ -7039,7 +7043,7 @@
       "name": "influxdb",
       "file": {
         "path": "templates/influxdb.yaml",
-        "sha256": "73c4bea0cdbcfcce5e11ccc0106cdb13b01d27ab6cfbf9e638142ff24ee3e42a"
+        "sha256": "7c69795fb0e2e513f7c952cd9229964d5252e64989dc77d6fc8546edb8bbdc96"
       },
       "icon": {
         "path": "icons/influxdb.svg",
@@ -7061,8 +7065,8 @@
       "license": "MIT",
       "versions": [
         {
-          "name": "2.9",
-          "release": "2.9.1",
+          "name": "2.10",
+          "release": "2.10.3",
           "default": true
         }
       ],
@@ -7129,7 +7133,7 @@
       "name": "inventree",
       "file": {
         "path": "templates/inventree.yaml",
-        "sha256": "789b73a8586aeeca7cca38de8bfe5c96a5e87b3aa0463481484a7b6538d54aa1"
+        "sha256": "843d92c9ffae9c2d4e2e4a294e22575d28e97aa6d8ab1df97b7407ffef86f118"
       },
       "icon": {
         "path": "icons/inventree.svg",
@@ -7718,7 +7722,7 @@
       "name": "kafka",
       "file": {
         "path": "templates/kafka.yaml",
-        "sha256": "6a3272756973c741bf1c8f76c119ab5d0c8ee014bb09d7fb3ed1799e642682fc"
+        "sha256": "8547cc9f30495bbfe222880001661a372163b562b7682e7c2ba1789677114bb7"
       },
       "icon": {
         "path": "icons/kafka.svg",
@@ -7744,8 +7748,8 @@
       "license": "Apache-2.0",
       "versions": [
         {
-          "name": "4.3",
-          "release": "4.3.2",
+          "name": "4.4",
+          "release": "4.4.0",
           "default": true
         }
       ],
@@ -7761,7 +7765,7 @@
       "name": "kafka-ui",
       "file": {
         "path": "templates/kafka-ui.yaml",
-        "sha256": "c80d80445b6e0d72297b73f9fb6ebbcac8f12929ac8cd7c54099f0846f31b71b"
+        "sha256": "6663aba6d7dcd96b0e483115b80026059ea9c6847d52d0cbbae4c6e4434689e0"
       },
       "icon": {
         "path": "icons/kafka-ui.svg",
@@ -7788,7 +7792,7 @@
       "versions": [
         {
           "name": "1.5",
-          "release": "1.5.0",
+          "release": "1.5.1",
           "default": true
         }
       ],
@@ -7846,7 +7850,7 @@
       "name": "karakeep",
       "file": {
         "path": "templates/karakeep.yaml",
-        "sha256": "dfb56929610a58be948781c53fa982b71ab61dfb3e5886126190c31fb730750b"
+        "sha256": "fcd2c4383966bf5767dd74f2d1fb592e3f0856e166e9928a48d10ae9ea456318"
       },
       "icon": {
         "path": "icons/karakeep.svg",
@@ -7938,7 +7942,7 @@
       "name": "kener",
       "file": {
         "path": "templates/kener.yaml",
-        "sha256": "dbd5b061cdd03fc7aa4f2f3945d05210a8f9a42cf4f6950bc25a1a24fabe52c9"
+        "sha256": "3cab39fb25c6d59eecc9d477038c464753f6db3b6cd4f90b67c2071e816dc624"
       },
       "icon": {
         "path": "icons/kener.svg",
@@ -8369,7 +8373,7 @@
       "name": "kuzzle",
       "file": {
         "path": "templates/kuzzle.yaml",
-        "sha256": "2fb79d9440f9246bcdc17a706aca96d6b755a4a579fe0e91058a3596c3d62584"
+        "sha256": "e403d501f80b2a687194c1c663b9aad9f010ec65fee7b0c18c78c360907b82dd"
       },
       "icon": {
         "path": "icons/kuzzle.png",
@@ -8535,7 +8539,7 @@
       "name": "langfuse",
       "file": {
         "path": "templates/langfuse.yaml",
-        "sha256": "5af0ff3aab4b63888ddc592591a8ce9c25a925e11cb9ca964ecce1ca198df33d"
+        "sha256": "09e2725e9dea98f00fc0b8784c315ea77534c59bd2407ae1d612d09fc3881b19"
       },
       "icon": {
         "path": "icons/langfuse.svg",
@@ -8693,7 +8697,7 @@
       "name": "librechat",
       "file": {
         "path": "templates/librechat.yaml",
-        "sha256": "dab8ae8ca498eaed843e45f245505537e1b36bc1384a172f0861a2e8d80b7ff7"
+        "sha256": "2ae06513146eac802ce835bd9f384e70c6e93b66b13e12934bdb69d9669fff61"
       },
       "icon": {
         "path": "icons/librechat.svg",
@@ -9526,7 +9530,7 @@
       "name": "manticore",
       "file": {
         "path": "templates/manticore.yaml",
-        "sha256": "2582489b256abf9a38f16e78b0fa84947407ca5c0693c66f2a78d7cdeea48f9a"
+        "sha256": "b1f11ab3ab073059a2ef179ecaef7ebc89f122251b14d062990ba6e78fca27d8"
       },
       "icon": {
         "path": "icons/manticore.svg",
@@ -9552,6 +9556,10 @@
       "license": "GPL-3.0-or-later",
       "versions": [
         {
+          "name": "32.1",
+          "release": "32.1.3"
+        },
+        {
           "name": "29.9",
           "release": "29.9.0",
           "default": true
@@ -9569,7 +9577,7 @@
       "name": "mariadb",
       "file": {
         "path": "templates/mariadb.yaml",
-        "sha256": "b6a57f7a983c84b39a3e4d96c7b33016124cfd4f67b8b62ce209e789e13b2a37"
+        "sha256": "6d187c96fd1d0d7aed9630bea910702de40980b5b64be9dfc4b7bf89995a5db7"
       },
       "icon": {
         "path": "icons/mariadb.svg",
@@ -9592,13 +9600,17 @@
       "license": "GPL-2.0",
       "versions": [
         {
+          "name": "12.3",
+          "release": "12.3.4"
+        },
+        {
           "name": "11.8",
-          "release": "11.8.9",
+          "release": "11.8.10",
           "default": true
         },
         {
           "name": "11.4",
-          "release": "11.4.13"
+          "release": "11.4.14"
         }
       ],
       "requires": {
@@ -9613,7 +9625,7 @@
       "name": "mariadb-managed",
       "file": {
         "path": "templates/mariadb-managed.yaml",
-        "sha256": "f9225a23e85728ab9478dabecad6460e657eadefc7798bbc7be61dfbfc9fb467"
+        "sha256": "a08b081385d927972134974bb0b99347bae327452beed43239ca42f298bb80ac"
       },
       "icon": {
         "path": "icons/mariadb.svg",
@@ -9639,13 +9651,17 @@
       "license": "GPL-2.0",
       "versions": [
         {
+          "name": "12.3",
+          "release": "12.3.4"
+        },
+        {
           "name": "11.8",
-          "release": "11.8.9",
+          "release": "11.8.10",
           "default": true
         },
         {
           "name": "11.4",
-          "release": "11.4.13"
+          "release": "11.4.14"
         }
       ],
       "requires": {
@@ -9664,7 +9680,7 @@
       "name": "mariadb-replica",
       "file": {
         "path": "templates/mariadb-replica.yaml",
-        "sha256": "f6d0e856c130db0ee5944a986f34b46f7b852a8b65b3c69b3715d978dc0b6405"
+        "sha256": "2f34070ea1717b4aa113d8ca023bbb59619f07f62be6f47ce06dba0416a4047c"
       },
       "icon": {
         "path": "icons/mariadb.svg",
@@ -9691,13 +9707,17 @@
       "license": "GPL-2.0-only",
       "versions": [
         {
+          "name": "12.3",
+          "release": "12.3.4"
+        },
+        {
           "name": "11.8",
-          "release": "11.8.9",
+          "release": "11.8.10",
           "default": true
         },
         {
           "name": "11.4",
-          "release": "11.4.13"
+          "release": "11.4.14"
         }
       ],
       "requires": {
@@ -9819,7 +9839,7 @@
       "name": "mastodon",
       "file": {
         "path": "templates/mastodon.yaml",
-        "sha256": "bb66e703d0364bf024a5dd3408cc558c70c7961a2c8dc8cb4578efc6ab29762d"
+        "sha256": "f722e6bb44c906c8ace3055aa8dd55cbeaae67b61e019615620d5c84b99c8330"
       },
       "icon": {
         "path": "icons/mastodon.svg",
@@ -10142,7 +10162,7 @@
       "name": "meilisearch",
       "file": {
         "path": "templates/meilisearch.yaml",
-        "sha256": "3eb85ef079947afcd5163096ff21fb98975d760daf24be693ce30b765470ea2e"
+        "sha256": "a5776dc2bd56c8038ea419ff236a4bc666ab2e98c738961f99de7f2b2fe7048d"
       },
       "icon": {
         "path": "icons/meilisearch.svg",
@@ -10164,8 +10184,8 @@
       "license": "MIT",
       "versions": [
         {
-          "name": "1.53",
-          "release": "1.53.3",
+          "name": "1.60",
+          "release": "1.60.2",
           "default": true
         }
       ],
@@ -10181,7 +10201,7 @@
       "name": "memcached",
       "file": {
         "path": "templates/memcached.yaml",
-        "sha256": "e3b018e98a257b1446d2dc69f85ebf1e48fa646029dbf43877f2aa4366692f48"
+        "sha256": "6f93397a3d4fd23720ae32ef8bd62737d277907afce41e5767e7664195c919cc"
       },
       "icon": {
         "path": "icons/memcached.svg",
@@ -10205,7 +10225,7 @@
       "versions": [
         {
           "name": "1.6",
-          "release": "1.6.45",
+          "release": "1.6.47",
           "default": true
         }
       ],
@@ -10496,7 +10516,7 @@
       "name": "mimir",
       "file": {
         "path": "templates/mimir.yaml",
-        "sha256": "49d97c0cfbfe4fe7ec3b7b7c6bd4e1b2597998a9d05dfb0e056168edc46b63db"
+        "sha256": "e2d8c9638378af8c13e385722c56cde4500cf4a5c03b9125e61d14fa59be2bd1"
       },
       "icon": {
         "path": "icons/mimir.svg",
@@ -10524,7 +10544,7 @@
       "versions": [
         {
           "name": "3.2",
-          "release": "3.2.5",
+          "release": "3.2.7",
           "default": true
         }
       ],
@@ -10673,7 +10693,7 @@
       "name": "misskey",
       "file": {
         "path": "templates/misskey.yaml",
-        "sha256": "ec967825cfa41c1d9144fb665f931da6a04a3351b5bece9df07f22ff9cf3a36a"
+        "sha256": "8b30894f2c47b7f6eaff22844219275674e996fa2b7b409aa98f2606714d80a1"
       },
       "icon": {
         "path": "icons/misskey.svg",
@@ -10727,7 +10747,7 @@
       "name": "mongodb",
       "file": {
         "path": "templates/mongodb.yaml",
-        "sha256": "4cd0f1ccf6941e259e1310707f35f1f3a53ecbb5fa470edc198b570200638f31"
+        "sha256": "e26b91c62c151b06a836be985455d4480b6f4c5ba63f93e34ecaf1abc57a1b47"
       },
       "icon": {
         "path": "icons/mongodb.svg",
@@ -10748,17 +10768,17 @@
       "license": "SSPL-1.0",
       "versions": [
         {
-          "name": "8.2",
-          "release": "8.2.12",
+          "name": "9.0",
+          "release": "9.0.2"
+        },
+        {
+          "name": "8.3",
+          "release": "8.3.18",
           "default": true
         },
         {
-          "name": "8.0",
-          "release": "8.0.38"
-        },
-        {
           "name": "7.0",
-          "release": "7.0.48"
+          "release": "7.0.50"
         }
       ],
       "requires": {
@@ -11009,7 +11029,7 @@
       "name": "mysql",
       "file": {
         "path": "templates/mysql.yaml",
-        "sha256": "d1a4405dcb588193d3569640a1e81e07a06098e06ca1ebf13b9f38d7c8dad3ae"
+        "sha256": "094193da5c7f16dc4b6c7bd4743a33dd85dada26d8b4ecb852c4c65826c95e82"
       },
       "icon": {
         "path": "icons/mysql.svg",
@@ -11032,12 +11052,12 @@
       "versions": [
         {
           "name": "8.4",
-          "release": "8.4.13",
+          "release": "8.4.13.1",
           "default": true
         },
         {
           "name": "9.7",
-          "release": "9.7.4"
+          "release": "9.7.4.1"
         }
       ],
       "requires": {
@@ -11052,7 +11072,7 @@
       "name": "mysql-replica",
       "file": {
         "path": "templates/mysql-replica.yaml",
-        "sha256": "c1a95e5aa75c49f6dfbbc3f5f32cb8b785f9484ba848238dfb3978d0782cffdf"
+        "sha256": "5a1c67218ff59c335a3a85dd0eef832ea4b3d9ce3d57e3ffd160ea796b90d9ec"
       },
       "icon": {
         "path": "icons/mysql.svg",
@@ -11080,12 +11100,12 @@
       "versions": [
         {
           "name": "8.4",
-          "release": "8.4.13",
+          "release": "8.4.13.1",
           "default": true
         },
         {
           "name": "9.7",
-          "release": "9.7.4"
+          "release": "9.7.4.1"
         }
       ],
       "requires": {
@@ -11144,7 +11164,7 @@
       "name": "n8n-queue",
       "file": {
         "path": "templates/n8n-queue.yaml",
-        "sha256": "36ad7c9aa1c3c4809354a8099519d6f29a578a7577649b07dbde5317974cfa2d"
+        "sha256": "0a266c92dcbd97ee17c29b8a0593f503557db3fb18cd7385fa990993e3536cec"
       },
       "icon": {
         "path": "icons/n8n.svg",
@@ -11282,7 +11302,7 @@
       "name": "nats",
       "file": {
         "path": "templates/nats.yaml",
-        "sha256": "de2b398e6bfea026d411608ec1bed140c9ad5e515ffcf71334cff8692ffda268"
+        "sha256": "c17aac710171189315ecd0d05303e74fd90032639e590f055b92d236ba8d49b4"
       },
       "icon": {
         "path": "icons/nats.svg",
@@ -11307,7 +11327,7 @@
       "versions": [
         {
           "name": "2.15",
-          "release": "2.15.3",
+          "release": "2.15.4",
           "default": true
         }
       ],
@@ -11365,7 +11385,7 @@
       "name": "neo4j",
       "file": {
         "path": "templates/neo4j.yaml",
-        "sha256": "871ad5d8e00895c722bca49fb796e98fcc44a0db4706285806061561fefe339d"
+        "sha256": "5da151647f23bd6e6b613db2399af25d9f7b652078e991a43637c55faa8c1597"
       },
       "icon": {
         "path": "icons/neo4j.svg",
@@ -11387,8 +11407,12 @@
       "license": "GPL-3.0",
       "versions": [
         {
+          "name": "2026",
+          "release": "2026.11.0"
+        },
+        {
           "name": "5.26",
-          "release": "5.26.33",
+          "release": "5.26.35",
           "default": true
         }
       ],
@@ -11404,7 +11428,7 @@
       "name": "netbox",
       "file": {
         "path": "templates/netbox.yaml",
-        "sha256": "50e151889e72d638e272a315abddf507b9a3808444cf226788cb6cfe3c06808a"
+        "sha256": "0feea20b953514b6f9a18e7b7ea0de96b5f249acbfa70c98b389a98dce6df10e"
       },
       "icon": {
         "path": "icons/netbox.svg",
@@ -12055,7 +12079,7 @@
       "name": "onetimesecret",
       "file": {
         "path": "templates/onetimesecret.yaml",
-        "sha256": "2f2d5fab1ef7c51cd76e06bc805def634d4afe530f560d87583084ca785b676f"
+        "sha256": "660c018671e2ca5c90f35154dc5026410e33cecc60a5940bfb61006a66a1b158"
       },
       "icon": {
         "path": "icons/onetimesecret.svg",
@@ -12482,7 +12506,7 @@
       "name": "opensearch",
       "file": {
         "path": "templates/opensearch.yaml",
-        "sha256": "fdeda02a70cc2f44fd07fc7fdafec0c14a1a7731eeb459a60a1f82b05c8be7e4"
+        "sha256": "e54ed52d1c5c0558070c20ec20e586c7eef85dd905cc49c51a7ec10447ed81a0"
       },
       "icon": {
         "path": "icons/opensearch.svg",
@@ -12509,13 +12533,13 @@
       "license": "Apache-2.0",
       "versions": [
         {
-          "name": "3.8",
-          "release": "3.8.0",
+          "name": "3.10",
+          "release": "3.10.1",
           "default": true
         },
         {
           "name": "2.19",
-          "release": "2.19.7"
+          "release": "2.19.9"
         }
       ],
       "requires": {
@@ -12637,7 +12661,7 @@
       "name": "outline",
       "file": {
         "path": "templates/outline.yaml",
-        "sha256": "600d31dc29cc7a2529313dfa1cd3d5804166d26f934ab722b247201ba2174f46"
+        "sha256": "5a2eb079194cd8743a1f3b8029ef2483f838ea28052bc655f102d45eab1c3159"
       },
       "icon": {
         "path": "icons/outline.svg",
@@ -12693,7 +12717,7 @@
       "name": "overleaf",
       "file": {
         "path": "templates/overleaf.yaml",
-        "sha256": "cabe5ba69f7554f6613f37f0ef389ec9b1eafa794c3b4e0adec9001bfd3715f7"
+        "sha256": "95870a4b2f80ffda847904ad72401b901e27ffedb50329e8142e68231eb04f1b"
       },
       "icon": {
         "path": "icons/overleaf.svg",
@@ -12843,7 +12867,7 @@
       "name": "paperless-ngx",
       "file": {
         "path": "templates/paperless-ngx.yaml",
-        "sha256": "4165b2ddb6d4910cf9fbaf34c6949121af5bea97ec13eb7cea9a372b595bbba1"
+        "sha256": "dc7e93d3ea7a7b48011ab36f2f0596674e73b201cfcedef37245ef0f7f3b5ce2"
       },
       "icon": {
         "path": "icons/paperless-ngx.svg",
@@ -12960,7 +12984,7 @@
       "name": "paradedb",
       "file": {
         "path": "templates/paradedb.yaml",
-        "sha256": "5fbea19def13980060c20dbd63212486bdbb2327b5a1ab7b5cf3eef4395eba1d"
+        "sha256": "dc8d6862766268842da53d5bd2d2fb534ca8a4433dc55776d2a77582713cb7d7"
       },
       "icon": {
         "path": "icons/paradedb.svg",
@@ -12990,8 +13014,8 @@
       "license": "AGPL-3.0-only",
       "versions": [
         {
-          "name": "0.25",
-          "release": "0.25.11",
+          "name": "0.28",
+          "release": "0.28.4",
           "default": true
         }
       ],
@@ -13059,7 +13083,7 @@
       "name": "peertube",
       "file": {
         "path": "templates/peertube.yaml",
-        "sha256": "35ba5d683fd30d1217a61e5e661bc924cb24d0868af03d70b6e677bc17969644"
+        "sha256": "3db13adb098aade614f49aedf79f1502dc980a42f31b04d49a4810f32e10b70d"
       },
       "icon": {
         "path": "icons/peertube.svg",
@@ -13116,7 +13140,7 @@
       "name": "penpot",
       "file": {
         "path": "templates/penpot.yaml",
-        "sha256": "abd044867e121b38d5d638a2dd0f3e29b44195caa932fe8bc31b5f4827ee1818"
+        "sha256": "518baafefc95d51488d4f572d4f488d50e4a8445aa64afda0670bee5d2edc26e"
       },
       "icon": {
         "path": "icons/penpot.svg",
@@ -13230,7 +13254,7 @@
       "name": "pgbouncer",
       "file": {
         "path": "templates/pgbouncer.yaml",
-        "sha256": "e6619c919874eea9f1aef5b8388e2258704e81b08acc15610acf5c2eae78f4c1"
+        "sha256": "b7c64147cbc9e4430bcb516628959a15363b5417d2f4c44059743c0e205a3f21"
       },
       "icon": {
         "path": "icons/pgbouncer.svg",
@@ -13255,8 +13279,8 @@
       "license": "ISC",
       "versions": [
         {
-          "name": "1.25",
-          "release": "1.25.2",
+          "name": "1.26",
+          "release": "1.26.2",
           "default": true
         }
       ],
@@ -13272,7 +13296,7 @@
       "name": "pgvector",
       "file": {
         "path": "templates/pgvector.yaml",
-        "sha256": "706d5bd547b3e1540f2bcfbea1cdf030dd8703ae86b223675760abd05e456212"
+        "sha256": "5728fa6d94a27ecd8acbb524b487bd19e3e7f96a9b533943558eaa1e401fb4e2"
       },
       "icon": {
         "path": "icons/pgvector.svg",
@@ -13308,6 +13332,15 @@
         }
       ],
       "versions": [
+        {
+          "name": "1.0",
+          "release": "1.0.0",
+          "variants": [
+            "pg18",
+            "pg17",
+            "pg16"
+          ]
+        },
         {
           "name": "0.8",
           "release": "0.8.7",
@@ -13510,7 +13543,7 @@
       "name": "plane",
       "file": {
         "path": "templates/plane.yaml",
-        "sha256": "51b1f9131c992122772a4eca46c28d8f589ca800211d68c7056a2293cf3f4e5e"
+        "sha256": "946a2ce479ab638686fe643944151dc0a4b63d2bb6a878ebd96456ff33d5ec6f"
       },
       "icon": {
         "path": "icons/plane.svg",
@@ -13874,7 +13907,7 @@
       "name": "postgres",
       "file": {
         "path": "templates/postgres.yaml",
-        "sha256": "122981d441751dbd9ff9fb5e424b2401210eb08567cbca3c5c5fe3588c71e36e"
+        "sha256": "53fc2de5b478e31ad626f104b13029797b8c823ac53429229eb37b9e21dab18c"
       },
       "icon": {
         "path": "icons/postgres.svg",
@@ -13907,6 +13940,14 @@
       ],
       "versions": [
         {
+          "name": "19",
+          "release": "19.0",
+          "variants": [
+            "alpine",
+            "debian"
+          ]
+        },
+        {
           "name": "18",
           "release": "18.7",
           "default": true,
@@ -13918,14 +13959,6 @@
         {
           "name": "17",
           "release": "17.12",
-          "variants": [
-            "alpine",
-            "debian"
-          ]
-        },
-        {
-          "name": "16",
-          "release": "16.16",
           "variants": [
             "alpine",
             "debian"
@@ -13986,7 +14019,7 @@
       "name": "postgres-managed",
       "file": {
         "path": "templates/postgres-managed.yaml",
-        "sha256": "ecc1f70cda68016a3e063994337c286ff0ce8fbfcf8546df1fb86bb94fcada49"
+        "sha256": "f251f2745d1559674bf9fb7e3c14a12dde1ce2a5743abd12df952a6b8d6f8f46"
       },
       "icon": {
         "path": "icons/postgres.svg",
@@ -14011,6 +14044,10 @@
       ],
       "license": "PostgreSQL",
       "versions": [
+        {
+          "name": "19",
+          "release": "19.0"
+        },
         {
           "name": "18",
           "release": "18.7",
@@ -14037,7 +14074,7 @@
       "name": "postgres-replica",
       "file": {
         "path": "templates/postgres-replica.yaml",
-        "sha256": "c9f43059128696bb48cfeb27972c17f78efb67e44a78d8f98b5977d4926bc747"
+        "sha256": "cca9b84cfd00a87d82bf33631c601fec8ac82e9ae25f84d3bd38bdb62c984370"
       },
       "icon": {
         "path": "icons/postgres.svg",
@@ -14072,6 +14109,14 @@
       ],
       "versions": [
         {
+          "name": "19",
+          "release": "19.0",
+          "variants": [
+            "alpine",
+            "debian"
+          ]
+        },
+        {
           "name": "18",
           "release": "18.7",
           "default": true,
@@ -14083,14 +14128,6 @@
         {
           "name": "17",
           "release": "17.12",
-          "variants": [
-            "alpine",
-            "debian"
-          ]
-        },
-        {
-          "name": "16",
-          "release": "16.16",
           "variants": [
             "alpine",
             "debian"
@@ -14158,7 +14195,7 @@
       "name": "postiz",
       "file": {
         "path": "templates/postiz.yaml",
-        "sha256": "dd8485b42dd3b9b31cd925cf7e1e5736f233b8fb67cb0cabbcde52441989d643"
+        "sha256": "00755ca49aea6740aa1b8e8e36d703448dd6dc5ef5f80a86d3ff7de3a7d00097"
       },
       "icon": {
         "path": "icons/postiz.svg",
@@ -14445,7 +14482,7 @@
       "name": "qdrant",
       "file": {
         "path": "templates/qdrant.yaml",
-        "sha256": "2ce9e9e9b975f7396679ca4aefc0a81167a8c84c91f9220670343293038980e9"
+        "sha256": "3cbf319c76a12352ddc076570bb4ac71542153b2a8419169963f6a28b7a5a9da"
       },
       "icon": {
         "path": "icons/qdrant.svg",
@@ -14469,8 +14506,8 @@
       "license": "Apache-2.0",
       "versions": [
         {
-          "name": "1.19",
-          "release": "1.19.2",
+          "name": "1.21",
+          "release": "1.21.0",
           "default": true
         }
       ],
@@ -14486,7 +14523,7 @@
       "name": "questdb",
       "file": {
         "path": "templates/questdb.yaml",
-        "sha256": "965bab4e62468b30e80a5a8846d20adf54f169f702a869192a2b51f2824fcfeb"
+        "sha256": "d6a354efe7c252cda1110809c47316aa232e9822fbbd8838b88b935b757877cf"
       },
       "icon": {
         "path": "icons/questdb.svg",
@@ -14509,8 +14546,8 @@
       "license": "Apache-2.0",
       "versions": [
         {
-          "name": "10.0",
-          "release": "10.0.1",
+          "name": "10.4",
+          "release": "10.4.0",
           "default": true
         }
       ],
@@ -14571,7 +14608,7 @@
       "name": "rabbitmq",
       "file": {
         "path": "templates/rabbitmq.yaml",
-        "sha256": "62668226ea9938010d297105b63b770f44e99a3785f921345ed7a60104592db6"
+        "sha256": "c49816c0e51bf97f2870c4be22638339a9a40c3af9073ce8ccc6a8284d165898"
       },
       "icon": {
         "path": "icons/rabbitmq.svg",
@@ -14595,8 +14632,8 @@
       "license": "MPL-2.0",
       "versions": [
         {
-          "name": "4.3",
-          "release": "4.3.7",
+          "name": "4.4",
+          "release": "4.4.2",
           "default": true
         }
       ],
@@ -14881,7 +14918,7 @@
       "name": "redis",
       "file": {
         "path": "templates/redis.yaml",
-        "sha256": "174329d4ec37ccf6b81e3892740ecbe5d731febd3c541ed933d09c9ec384be41"
+        "sha256": "c0afe55336f92a1fe42d6599f658bc17f81a1f494afaf9916a27dd28af339cc4"
       },
       "icon": {
         "path": "icons/redis.svg",
@@ -14905,8 +14942,8 @@
       "license": "AGPL-3.0-only",
       "versions": [
         {
-          "name": "8.10",
-          "release": "8.10.3",
+          "name": "8.12",
+          "release": "8.12.2",
           "default": true
         },
         {
@@ -15022,7 +15059,7 @@
       "name": "redpanda",
       "file": {
         "path": "templates/redpanda.yaml",
-        "sha256": "fd22b8824b5fae02086c2c5398140d2dfd016d2506fa7ab01c70799e545522d5"
+        "sha256": "da6d0941c6c14515e0cca6dfeeefdbc2ee64fccce4a27dbf3b3daca7a69ed40e"
       },
       "icon": {
         "path": "icons/redpanda.svg",
@@ -15047,8 +15084,8 @@
       "license": "BSL-1.1",
       "versions": [
         {
-          "name": "26.2",
-          "release": "26.2.7",
+          "name": "26.3",
+          "release": "26.3.2",
           "default": true
         }
       ],
@@ -15382,7 +15419,7 @@
       "name": "rsshub",
       "file": {
         "path": "templates/rsshub.yaml",
-        "sha256": "6ba14aef45493a152b90a746d507fba588519c160b45b42146a136ddfaac80de"
+        "sha256": "4fd6c69c5177ef4bccb3ffe96ce5a5fff723a8db6994bd7e7c1c87cc8b28101d"
       },
       "icon": {
         "path": "icons/rsshub.svg",
@@ -15624,7 +15661,7 @@
       "name": "scylladb",
       "file": {
         "path": "templates/scylladb.yaml",
-        "sha256": "ace105a3b325561ef8d9789e8bc240367eea390ec7864d89a94eedcba4796ee4"
+        "sha256": "79a283baffad579b33783e7294a284143e5c55735dcca490bba689384de8d9cd"
       },
       "icon": {
         "path": "icons/scylladb.svg",
@@ -15648,8 +15685,8 @@
       "license": "ScyllaDB-Source-Available-1.0",
       "versions": [
         {
-          "name": "2026.3",
-          "release": "2026.3.5",
+          "name": "2026.4",
+          "release": "2026.4.2",
           "default": true
         }
       ],
@@ -15665,7 +15702,7 @@
       "name": "seafile",
       "file": {
         "path": "templates/seafile.yaml",
-        "sha256": "a9e3d2c8dc4c18f96651e3a2ed74a40943bf6c1a0661a5c70de947ad18fd6041"
+        "sha256": "721b3c139d1765314a54269be66ae4ff5ca1d79c429306099ee9e9642b8c84ae"
       },
       "icon": {
         "path": "icons/seafile.svg",
@@ -15905,7 +15942,7 @@
       "name": "sequin",
       "file": {
         "path": "templates/sequin.yaml",
-        "sha256": "b1bcdb67a3f7b602588b60116d1876ea85ede5f6793b0d2c6eea7466e1fdf902"
+        "sha256": "129865bc950ef5822ba2dda3b84a38b5971f8c723421585f1186f4e6cdeaae61"
       },
       "icon": {
         "path": "icons/sequin.svg",
@@ -16683,7 +16720,7 @@
       "name": "supabase-postgres",
       "file": {
         "path": "templates/supabase-postgres.yaml",
-        "sha256": "eda6790420621f98877ece177830f673a783e4b2f94db5047fe62df8dd6d4eb6"
+        "sha256": "78f44b9e299e83f32bba6877896fc66256ccd9e9d5c3e1ad86c20e15654266d0"
       },
       "icon": {
         "path": "icons/postgres.svg",
@@ -16704,7 +16741,7 @@
       "versions": [
         {
           "name": "17",
-          "release": "17.12.0.000",
+          "release": "17.12.0.013",
           "default": true
         }
       ],
@@ -16770,7 +16807,7 @@
       "name": "surrealdb",
       "file": {
         "path": "templates/surrealdb.yaml",
-        "sha256": "2ab600996afab2e8b61bb0244f773180b6be083bb5aedeb879f9560ff6a67d54"
+        "sha256": "10abbb6b6b323d9efb86f7718cdcf0b78841a8f6255db9cb4e2fc17d82c6fea2"
       },
       "icon": {
         "path": "icons/surrealdb.svg",
@@ -16795,8 +16832,12 @@
       "license": "BSL-1.1",
       "versions": [
         {
-          "name": "3.1",
-          "release": "3.1.6",
+          "name": "4.1",
+          "release": "4.1.5"
+        },
+        {
+          "name": "3.3",
+          "release": "3.3.5",
           "default": true
         }
       ],
@@ -16812,7 +16853,7 @@
       "name": "swetrix",
       "file": {
         "path": "templates/swetrix.yaml",
-        "sha256": "9c051212639dd6254c668b23018b88f78424210eca74ae8f31fce39ff444ab12"
+        "sha256": "bce17a69ffb378e18e1fa19a1f7e56a68e4c4de35d6ba2637fa73362e7439d7a"
       },
       "icon": {
         "path": "icons/swetrix.png",
@@ -17068,7 +17109,7 @@
       "name": "teable",
       "file": {
         "path": "templates/teable.yaml",
-        "sha256": "079ee3ce2794eac5d5f46bd25e9ae4952e62e6f51af61add3c4f0b6deb547a0c"
+        "sha256": "3b8f3d5238dbb3c7343841a4016b0287ce89c16a153069270c70c08d3fc2c04f"
       },
       "icon": {
         "path": "icons/teable.svg",
@@ -17422,7 +17463,7 @@
       "name": "timescaledb",
       "file": {
         "path": "templates/timescaledb.yaml",
-        "sha256": "86b695ba55cd6c8cf1b04689f8e4e27ec253480f1d019a28e5f8a470ff83ad87"
+        "sha256": "3576aa5c13f81f26ffa18e1213c4fbb1b1e0a2c81b1fd34d95d94fc06402f12c"
       },
       "icon": {
         "path": "icons/timescaledb.svg",
@@ -17458,8 +17499,8 @@
       ],
       "versions": [
         {
-          "name": "2.30",
-          "release": "2.30.2",
+          "name": "2.32",
+          "release": "2.32.3",
           "default": true,
           "variants": [
             "pg18",
@@ -17727,7 +17768,7 @@
       "name": "twenty",
       "file": {
         "path": "templates/twenty.yaml",
-        "sha256": "b42f415516e6d6d7add43813c68860070801cd2cc452f52094fee47f39325c47"
+        "sha256": "127764db91ad65fd889388aacbb68de0175d8562438055dbd9b9ca7be41b273d"
       },
       "icon": {
         "path": "icons/twenty.svg",
@@ -17793,7 +17834,7 @@
       "name": "typebot",
       "file": {
         "path": "templates/typebot.yaml",
-        "sha256": "1c6c9ddbecba586c79c5c22e11646a3482eaef8ed4ac461244b552933f3439ea"
+        "sha256": "83e29c6a79ea7e9085562b04ca7aa4ae890bde61aca9c75c43f5383a8e37b701"
       },
       "icon": {
         "path": "icons/typebot.svg",
@@ -18137,7 +18178,7 @@
       "name": "valkey",
       "file": {
         "path": "templates/valkey.yaml",
-        "sha256": "ee29697776b67d663a30ca33b03420cae10ada3d87e71b3b7b82455a3b4bf300"
+        "sha256": "9556065a4b4d8c08619eced1859f08f6146e6c1d2958aa99b68ce56a73aafeda"
       },
       "icon": {
         "path": "icons/valkey.svg",
@@ -18161,13 +18202,13 @@
       "license": "BSD-3-Clause",
       "versions": [
         {
-          "name": "9.1",
-          "release": "9.1.3",
+          "name": "9.2",
+          "release": "9.2.2",
           "default": true
         },
         {
           "name": "8.1",
-          "release": "8.1.11"
+          "release": "8.1.13"
         }
       ],
       "requires": {
@@ -18182,7 +18223,7 @@
       "name": "varnish",
       "file": {
         "path": "templates/varnish.yaml",
-        "sha256": "15697ac0f0be32fad1183f1689a39f1cd650e6d65d0c8d74bf83f7c924207a0c"
+        "sha256": "419d717d7365e6976cfb038178e58b0a9f1e6685dcebeb14b56790336e490a43"
       },
       "icon": {
         "path": "icons/varnish.svg",
@@ -18210,8 +18251,8 @@
       "license": "BSD-2-Clause",
       "versions": [
         {
-          "name": "9.0",
-          "release": "9.0.4",
+          "name": "9.1",
+          "release": "9.1.1",
           "default": true
         }
       ],
@@ -18488,7 +18529,7 @@
       "name": "victoriametrics",
       "file": {
         "path": "templates/victoriametrics.yaml",
-        "sha256": "79c0aec54a5ecb31c94e5168da373ee429131fffdc244f3ca0d63fa751005706"
+        "sha256": "0823d086090e1793e86212f74980cd38a6ce798aabc762fd88ee6244b3a2cbfa"
       },
       "icon": {
         "path": "icons/victoriametrics.svg",
@@ -18515,8 +18556,8 @@
       "license": "Apache-2.0",
       "versions": [
         {
-          "name": "1.152",
-          "release": "1.152.0",
+          "name": "1.159",
+          "release": "1.159.0",
           "default": true
         }
       ],
@@ -18664,7 +18705,7 @@
       "name": "wanderer",
       "file": {
         "path": "templates/wanderer.yaml",
-        "sha256": "9ab06e9cd50b4b1a2ac9d5accf67c7a77c86fe1cf919a2784fea0a81caebb7c3"
+        "sha256": "d21338ae1634b51beec6709e8b8446afe10ba3fe9c12754b456db53592ff1845"
       },
       "icon": {
         "path": "icons/wanderer.svg",
@@ -18817,7 +18858,7 @@
       "name": "wekan",
       "file": {
         "path": "templates/wekan.yaml",
-        "sha256": "6da54823dd6d1db8bda6b3bcd3169db2da5162d17f6f5c91a6bb1aba8e3c61ae"
+        "sha256": "979041fe6e4df607637b05bc3fd1bed00ff599544b7e1afb4bf09baf4fc06e77"
       },
       "icon": {
         "path": "icons/wekan.svg",
@@ -19109,7 +19150,7 @@
       "name": "yamtrack",
       "file": {
         "path": "templates/yamtrack.yaml",
-        "sha256": "9b1c6cc33112886f6c85baec8e99961bcbe4139cc3f84c09fb0363e51f66ccba"
+        "sha256": "973e206a20619dd1a29f7f164a8bc850a5dbff2a248fab0777cffb3556d8109c"
       },
       "icon": {
         "path": "icons/yamtrack.png",
@@ -19157,7 +19198,7 @@
       "name": "yamtrack-postgres",
       "file": {
         "path": "templates/yamtrack-postgres.yaml",
-        "sha256": "05e2a06dafbb69ed7ee310c561dffeb0c6324d94e3b03ed7a88f2efb05c25b3d"
+        "sha256": "922d141e10ac80a4bec22e350f1c189221189a8ae20d1dce4fc5c0f382823fc9"
       },
       "icon": {
         "path": "icons/yamtrack.png",
@@ -19375,7 +19416,7 @@
       "name": "zulip",
       "file": {
         "path": "templates/zulip.yaml",
-        "sha256": "8d6082fa5b9328f32a3e409f6149a5690dd9625ca84136e2511e0c8ac52f2662"
+        "sha256": "392464df7c3d41786ca1a97f73be6c881b680b17278bd9986375b01a8013f85c"
       },
       "icon": {
         "path": "icons/zulip.svg",

@@ -100,7 +100,7 @@ dependencies:
   - name: cache
     title: Redis
     template: redis
-    version: "8.10"
+    version: "8.12"
     params:
       # It holds the execution queue, so evicting a key would lose a run rather than a
       # cached value.

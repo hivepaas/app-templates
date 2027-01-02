@@ -103,7 +103,7 @@ dependencies:
   - name: cache
     title: Cache and key-value store
     template: redis
-    version: "8.10"
+    version: "8.12"
     params:
       # Kuzzle's key-value API stores users' data here, not only a cache: Redis refuses
       # writes when it is full rather than evicting a key someone stored.
